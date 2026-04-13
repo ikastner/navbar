@@ -1,0 +1,424 @@
+comment: Composant Section Formulaires - Modulaire et réutilisable
+↓formulairesSection [ngx.components.UIElement-1762800900001]: 
+  tagName: section
+  ↓Attr [ngx.components.UIAttribute-1762800900002]: 
+    attrName: class
+    attrValue: 
+      - xmlizable: 
+        - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+        - MobileSmartSourceType: plain:formulaires-content
+  ↓header [ngx.components.UIElement-1762800900003]: 
+    tagName: header
+    ↓Attr [ngx.components.UIAttribute-1762800900004]: 
+      attrName: class
+      attrValue: 
+        - xmlizable: 
+          - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+          - MobileSmartSourceType: plain:formulaires-header
+    ↓titleWrapper [ngx.components.UIElement-1762800900005]: 
+      tagName: div
+      ↓Attr [ngx.components.UIAttribute-1762800900006]: 
+        attrName: class
+        attrValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:formulaires-title-wrapper
+      ↓labelBack [ngx.components.UIElement-1762800900007]: 
+        tagName: label
+        ↓Attr [ngx.components.UIAttribute-1762800900008]: 
+          attrName: for
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:nav-formulaires-toggle
+        ↓Attr1 [ngx.components.UIAttribute-1762800900009]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:formulaires-back
+        ↓Attr2 [ngx.components.UIAttribute-1762800900010]: 
+          attrName: aria-label
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:Retour
+        ↓iconBack [ngx.components.UIElement-1762800900011]: 
+          selfClose: true
+          tagName: img
+          ↓Attr [ngx.components.UIAttribute-1762800900012]: 
+            attrName: src
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:assets/home/icon-chevron-left.svg
+          ↓Attr1 [ngx.components.UIAttribute-1762800900013]: 
+            attrName: alt
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:Retour
+      ↓h2 [ngx.components.UIElement-1762800900014]: 
+        tagName: h2
+        ↓Attr [ngx.components.UIAttribute-1762800900015]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:formulaires-title
+        ↓Text [ngx.components.UIText-1762800900016]: 
+          textValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:Formulaires
+  ↓navSection [ngx.components.UIElement-1762800900017]: 
+    tagName: nav
+    ↓Attr [ngx.components.UIAttribute-1762800900018]: 
+      attrName: class
+      attrValue: 
+        - xmlizable: 
+          - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+          - MobileSmartSourceType: plain:formulaires-nav
+    ↓category1 [ngx.components.UIElement-1762800900019]: 
+      tagName: details
+      ↓Attr [ngx.components.UIAttribute-1762800900020]: 
+        attrName: class
+        attrValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:form-category
+      ↓Attr1 [ngx.components.UIAttribute-1762800900021]: 
+        attrName: open
+        attrValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:
+      ↓summary [ngx.components.UIElement-1762800900022]: 
+        tagName: summary
+        ↓Attr [ngx.components.UIAttribute-1762800900023]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:form-category-header
+        ↓icon [ngx.components.UIElement-1762800900024]: 
+          selfClose: true
+          tagName: img
+          ↓Attr [ngx.components.UIAttribute-1762800900025]: 
+            attrName: src
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:assets/home/icon-nav-demandes.svg
+          ↓Attr1 [ngx.components.UIAttribute-1762800900026]: 
+            attrName: alt
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:Badge
+        ↓Text [ngx.components.UIText-1762800900027]: 
+          textValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:Demande de badge
+      ↓content [ngx.components.UIElement-1762800900028]: 
+        tagName: div
+        ↓Attr [ngx.components.UIAttribute-1762800900029]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:form-category-content
+        ↓link [ngx.components.UIElement-1762800900030]: 
+          tagName: a
+          ↓Attr [ngx.components.UIAttribute-1762800900031]: 
+            attrName: href
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:#
+          ↓Attr1 [ngx.components.UIAttribute-1762800900032]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:form-link
+          ↓Text [ngx.components.UIText-1762800900033]: 
+            textValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:Nouvelle demande
+    ↓category2 [ngx.components.UIElement-1762800900034]: 
+      tagName: details
+      ↓Attr [ngx.components.UIAttribute-1762800900035]: 
+        attrName: class
+        attrValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:form-category
+      ↓summary [ngx.components.UIElement-1762800900036]: 
+        tagName: summary
+        ↓Attr [ngx.components.UIAttribute-1762800900037]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:form-category-header
+        ↓icon [ngx.components.UIElement-1762800900038]: 
+          selfClose: true
+          tagName: img
+          ↓Attr [ngx.components.UIAttribute-1762800900039]: 
+            attrName: src
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:assets/home/icon-nav-parking.svg
+          ↓Attr1 [ngx.components.UIAttribute-1762800900040]: 
+            attrName: alt
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:Parking
+        ↓Text [ngx.components.UIText-1762800900041]: 
+          textValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:Parking
+      ↓content [ngx.components.UIElement-1762800900042]: 
+        tagName: div
+        ↓Attr [ngx.components.UIAttribute-1762800900043]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:form-category-content
+        ↓link [ngx.components.UIElement-1762800900044]: 
+          tagName: a
+          ↓Attr [ngx.components.UIAttribute-1762800900045]: 
+            attrName: href
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:#
+          ↓Attr1 [ngx.components.UIAttribute-1762800900046]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:form-link
+          ↓Text [ngx.components.UIText-1762800900047]: 
+            textValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:Réserver une place
+    ↓category3 [ngx.components.UIElement-1762800900048]: 
+      tagName: details
+      ↓Attr [ngx.components.UIAttribute-1762800900049]: 
+        attrName: class
+        attrValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:form-category
+      ↓summary [ngx.components.UIElement-1762800900050]: 
+        tagName: summary
+        ↓Attr [ngx.components.UIAttribute-1762800900051]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:form-category-header
+        ↓icon [ngx.components.UIElement-1762800900052]: 
+          selfClose: true
+          tagName: img
+          ↓Attr [ngx.components.UIAttribute-1762800900053]: 
+            attrName: src
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:assets/home/icon-nav-heuresup.svg
+          ↓Attr1 [ngx.components.UIAttribute-1762800900054]: 
+            attrName: alt
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:Heures Supp
+        ↓Text [ngx.components.UIText-1762800900055]: 
+          textValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:Heures Supp
+      ↓content [ngx.components.UIElement-1762800900056]: 
+        tagName: div
+        ↓Attr [ngx.components.UIAttribute-1762800900057]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:form-category-content
+        ↓link [ngx.components.UIElement-1762800900058]: 
+          tagName: a
+          ↓Attr [ngx.components.UIAttribute-1762800900059]: 
+            attrName: href
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:#
+          ↓Attr1 [ngx.components.UIAttribute-1762800900060]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:form-link
+          ↓Text [ngx.components.UIText-1762800900061]: 
+            textValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:Déclarer des heures
+↓Style [ngx.components.UIStyle-1762800900062]: 
+  styleContent: 
+    - xmlizable: 
+      - ↑classname: com.twinsoft.convertigo.beans.common.FormatedContent
+      - com.twinsoft.convertigo.beans.common.FormatedContent: 
+        →: |
+          '.formulaires-content {
+            display: none;
+            background: #ffffff;
+            padding: 30px 16px;
+            flex-direction: column;
+            gap: 20px;
+            align-items: flex-start;
+            justify-content: flex-start;
+            position: sticky;
+            top: 0;
+            height: 100vh;
+            overflow-y: hidden;
+            width: 270px;
+            min-width: 220px;
+            max-width: 297px;
+            flex-shrink: 0;
+          }
+          
+          #nav-formulaires-toggle:checked ~ .app-container .formulaires-content {
+            display: flex;
+          }
+          
+          .formulaires-header {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: space-between;
+            align-self: stretch;
+          }
+          
+          .formulaires-title-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+          }
+          
+          .formulaires-title {
+            color: #1a428a;
+            font-family: "Montserrat", sans-serif;
+            font-size: 28px;
+            font-weight: 700;
+            font-style: normal;
+            margin: 0;
+          }
+          
+          .formulaires-back {
+            background: transparent;
+            border: none;
+            padding: 8px;
+            cursor: pointer;
+            border-radius: 8px;
+            transition: background 0.2s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+          }
+          
+          .formulaires-back:hover {
+            background: #f8f9fa;
+          }
+          
+          .formulaires-back img {
+            width: 20px;
+            height: 20px;
+          }
+          
+          .formulaires-nav {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            align-self: stretch;
+            overflow-y: auto;
+            flex: 1;
+          }
+          
+          .form-category {
+            border: none;
+          }
+          
+          .form-category-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px 16px;
+            cursor: pointer;
+            list-style: none;
+            border-radius: 8px;
+            transition: background 0.2s ease;
+            position: relative;
+          }
+          
+          .form-category-header::-webkit-details-marker {
+            display: none;
+          }
+          
+          .form-category-header::before {
+            content: "›";
+            position: absolute;
+            right: 16px;
+            font-size: 20px;
+            color: #6c757d;
+            transition: transform 0.2s ease;
+          }
+          
+          .form-category[open] .form-category-header::before {
+            transform: rotate(90deg);
+          }
+          
+          .form-category-header img {
+            width: 20px;
+            height: 20px;
+            flex-shrink: 0;
+          }
+          
+          .form-category-header:hover {
+            background: #f8f9fa;
+          }
+          
+          .form-category-content {
+            padding: 8px 0 8px 48px;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+          }
+          
+          .form-link {
+            padding: 8px 12px;
+            color: #495057;
+            text-decoration: none;
+            font-family: "Roboto-Regular", sans-serif;
+            font-size: 14px;
+            border-radius: 6px;
+            transition: all 0.2s ease;
+            display: block;
+          }
+          
+          .form-link:hover {
+            background: #e6e9ec;
+            color: #1a428a;
+            transform: translateX(4px);
+          }
+          '

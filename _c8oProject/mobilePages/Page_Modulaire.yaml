@@ -1,0 +1,515 @@
+comment: Page Ultra-Simple - Utilise appLayoutComplete qui contient TOUT
+scriptContent: 
+  - xmlizable: 
+    - ↑classname: com.twinsoft.convertigo.beans.common.FormatedContent
+    - com.twinsoft.convertigo.beans.common.FormatedContent: 
+      →: |
+        '/*Begin_c8o_PageImport*/
+        /*End_c8o_PageImport*/
+        /*Begin_c8o_PageDeclaration*/
+        	// Variables spécifiques à votre page
+        	notificationsData = [
+        		{"title": "Badges", "desc": "John Doe a refusé votre demande", "iconType": "badge"},
+        		{"title": "Parking", "desc": "John Doe a validé votre demande de badge", "iconType": "parking"},
+        		{"title": "Heures Supp", "desc": "Vous avez une action à réaliser", "iconType": "heuresup"}
+        	];
+        	
+        	chatbotSuggestions = [
+        		"Mes heures supplémentaires",
+        		"Statut de ma demande de badge",
+        		"Réserver un parking",
+        		"Aide et documentation"
+        	];
+        	
+        	/*End_c8o_PageDeclaration*/
+        /*Begin_c8o_PageConstructor*/
+        		/*End_c8o_PageConstructor*/
+        /*Begin_c8o_PageFunction*/
+        	public handleNotifClick(event: any) {
+        		console.log(''Notification clicked:'', event.notification);
+        	}
+        	
+        	public handleChatbotClick(event: any) {
+        		console.log(''Chatbot suggestion:'', event.suggestion);
+        	}
+        	
+        	/*public ngOnInit() {
+        		// Attendre que le DOM soit prêt
+        		setTimeout(() => {
+        			this.initToggles();
+        		}, 100);
+        	}*/
+        	
+        	public initToggles() {
+        		// Ajuster le main selon l''état des toggles
+        		this.updateMainPosition();
+        		
+        		// Écouter les changements du toggle formulaires
+        		const formulairesToggle = document.getElementById(''nav-formulaires-toggle'');
+        		if (formulairesToggle) {
+        			formulairesToggle.addEventListener(''change'', () => {
+        				this.updateMainPosition();
+        			});
+        		}
+        		
+        		// Écouter les changements du toggle favoris
+        		const favoritesToggle = document.getElementById(''favorites-toggle'');
+        		if (favoritesToggle) {
+        			favoritesToggle.addEventListener(''change'', () => {
+        				this.updateMainPosition();
+        			});
+        		}
+        	}
+        	
+        	private updateMainPosition() {
+        		const mainContent = document.querySelector(''.main-content-from-page'') as HTMLElement;
+        		if (!mainContent) return;
+        		
+        		// Vérifier l''état du toggle formulaires
+        		const formulairesToggle = document.getElementById(''nav-formulaires-toggle'') as HTMLInputElement;
+        		const formulairesOpen = formulairesToggle?.checked || false;
+        		
+        		// Vérifier l''état du toggle favoris
+        		const favoritesToggle = document.getElementById(''favorites-toggle'') as HTMLInputElement;
+        		const favoritesOpen = favoritesToggle?.checked || false;
+        		
+        		// Ajuster la position gauche selon l''état des formulaires
+        		if (formulairesOpen) {
+        			mainContent.style.left = ''350px''; // Sidebar (80px) + Formulaires (270px)
+        		} else {
+        			mainContent.style.left = ''80px''; // Seulement sidebar
+        		}
+        		
+        		// Ajuster la position droite selon l''état des favoris
+        		if (favoritesOpen) {
+        			mainContent.style.right = ''240px'';
+        		} else {
+        			mainContent.style.right = ''60px'';
+        		}
+        		
+        		// Masquer/afficher la sidebar favoris - utiliser le même sélecteur que Page.yaml
+        		const favoritesSidebar = document.querySelector(''.favorites-sidebar'') as HTMLElement;
+        		if (favoritesSidebar) {
+        			if (favoritesOpen) {
+        				favoritesSidebar.style.width = ''240px'';
+        				favoritesSidebar.style.minWidth = ''240px'';
+        				favoritesSidebar.style.padding = ''24px 16px'';
+        				// Afficher les éléments
+        				const title = favoritesSidebar.querySelector(''.favorites-title'') as HTMLElement;
+        				const check = favoritesSidebar.querySelector(''.favorites-check'') as HTMLElement;
+        				const list = favoritesSidebar.querySelector(''.favorites-list'') as HTMLElement;
+        				const header = favoritesSidebar.querySelector(''.favorites-header'') as HTMLElement;
+        				const headerImg = favoritesSidebar.querySelector(''.favorites-header > img:first-child'') as HTMLElement;
+        				if (title) title.style.display = ''flex'';
+        				if (check) check.style.display = ''flex'';
+        				if (list) list.style.display = ''flex'';
+        				if (header) {
+        					header.style.justifyContent = ''flex-start'';
+        					header.style.margin = ''-8px 0 -8px -8px'';
+        					header.style.padding = ''8px'';
+        				}
+        				if (headerImg) headerImg.style.transform = ''rotate(0deg)'';
+        			} else {
+        				favoritesSidebar.style.width = ''60px'';
+        				favoritesSidebar.style.minWidth = ''60px'';
+        				favoritesSidebar.style.padding = ''24px 8px'';
+        				// Masquer les éléments
+        				const title = favoritesSidebar.querySelector(''.favorites-title'') as HTMLElement;
+        				const check = favoritesSidebar.querySelector(''.favorites-check'') as HTMLElement;
+        				const list = favoritesSidebar.querySelector(''.favorites-list'') as HTMLElement;
+        				const header = favoritesSidebar.querySelector(''.favorites-header'') as HTMLElement;
+        				const headerImg = favoritesSidebar.querySelector(''.favorites-header > img:first-child'') as HTMLElement;
+        				if (title) title.style.display = ''none'';
+        				if (check) check.style.display = ''none'';
+        				if (list) list.style.display = ''none'';
+        				if (header) {
+        					header.style.justifyContent = ''center'';
+        					header.style.margin = ''-8px 0'';
+        					header.style.padding = ''8px 0'';
+        				}
+        				if (headerImg) headerImg.style.transform = ''rotate(180deg)'';
+        			}
+        		}
+        	}
+        	/*End_c8o_PageFunction*/
+        '
+segment: path-to-page_modulaire
+title: Page Modulaire Ultra-Simple
+↓PageEvent [ngx.components.UIPageEvent-1762524470533]: 
+  ↓ngOnInit__ [ngx.components.UICustomAction-1762549925858]: 
+    actionValue: 
+      - xmlizable: 
+        - ↑classname: com.twinsoft.convertigo.beans.common.FormatedContent
+        - com.twinsoft.convertigo.beans.common.FormatedContent: 
+          →: |
+            '		page.c8o.log.debug(''[MB] ''+ props.actionFunction +'': ''+ props.actionName);
+            		setTimeout(() => {
+            			page.initToggles();
+            		}, 100);
+            		resolve();
+            '
+↓body [ngx.components.UIElement-1762900000001]: 
+  tagName: body
+  ↓favoritesToggleInput [ngx.components.UIElement-1762900000040]: 
+    selfClose: true
+    tagName: input
+    ↓Attr [ngx.components.UIAttribute-1762900000041]: 
+      attrName: type
+      attrValue: 
+        - xmlizable: 
+          - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+          - MobileSmartSourceType: plain:checkbox
+    ↓Attr1 [ngx.components.UIAttribute-1762900000042]: 
+      attrName: id
+      attrValue: 
+        - xmlizable: 
+          - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+          - MobileSmartSourceType: plain:favorites-toggle
+    ↓Attr2 [ngx.components.UIAttribute-1762900000043]: 
+      attrName: class
+      attrValue: 
+        - xmlizable: 
+          - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+          - MobileSmartSourceType: plain:favorites-toggle
+    ↓Attr3 [ngx.components.UIAttribute-1762900000044]: 
+      attrName: checked
+      attrValue: 
+        - xmlizable: 
+          - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+          - MobileSmartSourceType: plain:
+  ↓UseAppLayoutComplete [ngx.components.UIUseShared-1762900000002]: 
+    sharedcomponent: EspaceUnifie_SIRH.Application.NgxApp.appLayoutComplete
+    ↓suggestions [ngx.components.UIUseVariable-1762900000003]: 
+      varValue: 
+        - xmlizable: 
+          - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+          - MobileSmartSourceType: script:this.chatbotSuggestions
+    ↓userName [ngx.components.UIUseVariable-1762900000004]: 
+      varValue: 
+        - xmlizable: 
+          - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+          - MobileSmartSourceType: script:'Romain'
+    ↓notifications [ngx.components.UIUseVariable-1762900000005]: 
+      varValue: 
+        - xmlizable: 
+          - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+          - MobileSmartSourceType: script:this.notificationsData
+    ↓onSuggestionClick [ngx.components.UIControlEvent-1762900000006]: 
+      attrName: (onSuggestionClick)
+      eventName: onSuggestionClick
+      ↓CustomAction [ngx.components.UICustomAction-1762900000007]: 
+    ↓onNotificationClick [ngx.components.UIControlEvent-1762900000008]: 
+      attrName: (onNotificationClick)
+      eventName: onNotificationClick
+      ↓CustomAction [ngx.components.UICustomAction-1762900000009]: 
+  ↓mainContent [ngx.components.UIElement-1762900000010]: 
+    tagName: main
+    ↓Attr [ngx.components.UIAttribute-1762900000011]: 
+      attrName: class
+      attrValue: 
+        - xmlizable: 
+          - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+          - MobileSmartSourceType: plain:main-content main-content-from-page
+    ↓pageHeader [ngx.components.UIElement-1762900000012]: 
+      tagName: header
+      ↓Attr [ngx.components.UIAttribute-1762900000013]: 
+        attrName: class
+        attrValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:page-header
+      ↓pageTitle [ngx.components.UIElement-1762900000014]: 
+        tagName: h1
+        ↓Attr [ngx.components.UIAttribute-1762900000015]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:page-title
+        ↓Text [ngx.components.UIText-1762900000016]: 
+          textValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:Bonjour Romain, bienvenue dans Espace Unifié
+      ↓contentExample [ngx.components.UIElement-1762900000017]: 
+        tagName: div
+        ↓Attr [ngx.components.UIAttribute-1762900000018]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:content-example
+        ↓exampleCard [ngx.components.UIElement-1762900000019]: 
+          tagName: div
+          ↓Attr [ngx.components.UIAttribute-1762900000020]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:example-card
+          ↓Text [ngx.components.UIText-1762900000021]: 
+            textValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:✨ Architecture Ultra-Simple - Un seul composant !
+          ↓br [ngx.components.UIElement-1762900000022]: 
+            selfClose: true
+            tagName: br
+          ↓br1 [ngx.components.UIElement-1762900000023]: 
+            selfClose: true
+            tagName: br
+          ↓Text1 [ngx.components.UIText-1762900000024]: 
+            textValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:✅ Navbar + Formulaires + Modales dans appLayoutComplete
+          ↓br2 [ngx.components.UIElement-1762900000025]: 
+            selfClose: true
+            tagName: br
+          ↓Text2 [ngx.components.UIText-1762900000026]: 
+            textValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:✅ Main-content ici (votre contenu personnalisé)
+          ↓br3 [ngx.components.UIElement-1762900000027]: 
+            selfClose: true
+            tagName: br
+          ↓Text3 [ngx.components.UIText-1762900000028]: 
+            textValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:✅ Favoris séparé
+          ↓br4 [ngx.components.UIElement-1762900000029]: 
+            selfClose: true
+            tagName: br
+          ↓Text4 [ngx.components.UIText-1762900000030]: 
+            textValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:✅ Footer séparé
+  ↓UseFavoris [ngx.components.UIUseShared-1762900000031]: 
+    sharedcomponent: EspaceUnifie_SIRH.Application.NgxApp.favoris
+↓UseFooter [ngx.components.UIUseShared-1762900000032]: 
+  sharedcomponent: EspaceUnifie_SIRH.Application.NgxApp.footer
+  ↓copyrightText [ngx.components.UIUseVariable-1762900000033]: 
+    varValue: 
+      - xmlizable: 
+        - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+        - MobileSmartSourceType: script:'Espace Unifié version 1.0.2'
+  ↓copyrightSubText [ngx.components.UIUseVariable-1762900000034]: 
+    varValue: 
+      - xmlizable: 
+        - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+        - MobileSmartSourceType: script:'Urssaf Caisse nationale DRH/DAFA-RAD 2025-2026'
+↓Style [ngx.components.UIStyle-1762900000035]: 
+  styleContent: 
+    - xmlizable: 
+      - ↑classname: com.twinsoft.convertigo.beans.common.FormatedContent
+      - com.twinsoft.convertigo.beans.common.FormatedContent: 
+        →: |
+          '          body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            margin: 0;
+            padding: 0;
+            position: relative;
+          }
+          
+          /* Masquer le placeholder dans appLayoutComplete */
+          .app-container .main-content-placeholder {
+            display: none !important;
+          }
+          
+          /* Le main depuis la page - positionné pour remplacer le placeholder */
+          .main-content-from-page {
+            position: fixed;
+            top: 0;
+            left: 80px; /* Espace pour la sidebar */
+            right: 240px; /* Espace pour favoris (par défaut ouvert) */
+            bottom: 100px; /* Espace pour le footer */
+            padding: 32px 24px 24px 32px;
+            overflow-y: auto;
+            overflow-x: hidden;
+            background: #ffffff;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            align-items: flex-start;
+            justify-content: flex-start;
+            z-index: 1; /* Sous la sidebar et les formulaires */
+            transition: left 0.3s ease, right 0.3s ease;
+          }
+          
+          /* S''assurer que la sidebar et les formulaires sont au-dessus du main */
+          .sidebar {
+            z-index: 100 !important;
+            position: relative;
+          }
+          
+          .formulaires-content {
+            z-index: 100 !important;
+            position: relative;
+          }
+          
+          /* Ajuster selon l''état des favoris - le toggle est dans le body */
+          #favorites-toggle:not(:checked) ~ .main-content-from-page {
+            right: 60px !important;
+          }
+          
+          #favorites-toggle:checked ~ .main-content-from-page {
+            right: 240px !important;
+          }
+          
+          /* Masquer complètement la sidebar favoris quand fermée - même sélecteur que Page.yaml */
+          #favorites-toggle:not(:checked) ~ .app-container .favorites-sidebar,
+          #favorites-toggle:not(:checked) ~ .favorites-sidebar {
+            width: 60px !important;
+            min-width: 60px !important;
+            padding: 24px 8px !important;
+            overflow-y: hidden !important;
+          }
+          
+          #favorites-toggle:not(:checked) ~ .app-container .favorites-sidebar .favorites-title,
+          #favorites-toggle:not(:checked) ~ .app-container .favorites-sidebar .favorites-check,
+          #favorites-toggle:not(:checked) ~ .app-container .favorites-sidebar .favorites-list,
+          #favorites-toggle:not(:checked) ~ .favorites-sidebar .favorites-title,
+          #favorites-toggle:not(:checked) ~ .favorites-sidebar .favorites-check,
+          #favorites-toggle:not(:checked) ~ .favorites-sidebar .favorites-list {
+            display: none !important;
+          }
+          
+          #favorites-toggle:not(:checked) ~ .app-container .favorites-sidebar .favorites-header > img:first-child,
+          #favorites-toggle:not(:checked) ~ .favorites-sidebar .favorites-header > img:first-child {
+            transform: rotate(180deg) !important;
+          }
+          
+          #favorites-toggle:not(:checked) ~ .app-container .favorites-sidebar .favorites-header,
+          #favorites-toggle:not(:checked) ~ .favorites-sidebar .favorites-header {
+            justify-content: center !important;
+            margin: -8px 0 !important;
+            padding: 8px 0 !important;
+          }
+          
+          #favorites-toggle:checked ~ .app-container .favorites-sidebar,
+          #favorites-toggle:checked ~ .favorites-sidebar {
+            width: 240px !important;
+            min-width: 240px !important;
+            padding: 24px 16px !important;
+          }
+          
+          #favorites-toggle:checked ~ .app-container .favorites-sidebar .favorites-title,
+          #favorites-toggle:checked ~ .app-container .favorites-sidebar .favorites-check,
+          #favorites-toggle:checked ~ .app-container .favorites-sidebar .favorites-list,
+          #favorites-toggle:checked ~ .favorites-sidebar .favorites-title,
+          #favorites-toggle:checked ~ .favorites-sidebar .favorites-check,
+          #favorites-toggle:checked ~ .favorites-sidebar .favorites-list {
+            display: flex !important;
+          }
+          
+          /* Les positions seront gérées par JavaScript dans updateMainPosition() */
+          /* CSS de base - sera surchargé par JS */
+          .main-content-from-page {
+            left: 80px; /* Par défaut, seulement sidebar */
+            right: 240px; /* Par défaut, favoris ouverts */
+          }
+          
+          .page-header {
+            margin-bottom: 24px;
+            flex-shrink: 0;
+          }
+          
+          .page-title {
+            font-family: "Montserrat", sans-serif;
+            font-size: 32px;
+            font-weight: 700;
+            color: #1a428a;
+            margin: 0;
+            line-height: 1.3;
+          }
+          
+          .content-example {
+            background: #f8f9fa;
+            border-radius: 12px;
+            padding: 24px;
+            margin-top: 20px;
+            width: 100%;
+            flex: 1;
+            overflow-y: auto;
+            min-height: 0;
+          }
+          
+          .example-card {
+            background: white;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            font-family: "Roboto-Regular", sans-serif;
+            font-size: 16px;
+            line-height: 1.8;
+            color: #212529;
+          }
+          
+          .footer {
+            flex-shrink: 0;
+            margin-top: auto;
+            width: 100%;
+            position: relative;
+            z-index: 100;
+            background: #ffffff;
+          }
+          
+          /* CSS pour favoris - le toggle doit être dans le body pour fonctionner */
+          #favorites-toggle:not(:checked) ~ .app-container {
+            padding-right: 60px;
+          }
+          
+          #favorites-toggle:checked ~ .app-container {
+            padding-right: 240px;
+          }
+          
+          #favorites-toggle:checked ~ .app-container .favorites-sidebar {
+            width: 240px;
+            min-width: 240px;
+            padding: 24px 16px;
+          }
+          
+          #favorites-toggle:checked ~ .app-container .favorites-sidebar .favorites-title,
+          #favorites-toggle:checked ~ .app-container .favorites-sidebar .favorites-check,
+          #favorites-toggle:checked ~ .app-container .favorites-sidebar .favorites-list {
+            display: flex !important;
+          }
+          
+          /* Masquer le toggle favorites */
+          .favorites-toggle {
+            display: none !important;
+            visibility: hidden !important;
+            position: absolute !important;
+            opacity: 0 !important;
+            width: 0 !important;
+            height: 0 !important;
+            margin: 0 !important;
+            padding: 0 !important;
+          }
+          
+          /* S''assurer que le footer reste en bas */
+          .footer {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            width: 100%;
+            z-index: 1000;
+            background: #ffffff;
+            box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.1);
+          }
+          
+          /* Espace pour le footer */
+          body {
+            padding-bottom: 100px;
+          }
+          
+          .main-content-from-page {
+            padding-bottom: 120px; /* Espace pour le footer */
+          }
+          '

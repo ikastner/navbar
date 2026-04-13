@@ -1,0 +1,338 @@
+comment: Navbar Simple - Sidebar uniquement (sans checkboxes)
+↓sidebar [ngx.components.UIElement-1762801200001]: 
+  tagName: aside
+  ↓Attr [ngx.components.UIAttribute-1762801200002]: 
+    attrName: class
+    attrValue: 
+      - xmlizable: 
+        - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+        - MobileSmartSourceType: plain:sidebar
+  ↓sidebarInner [ngx.components.UIElement-1762801200003]: 
+    tagName: div
+    ↓Attr [ngx.components.UIAttribute-1762801200004]: 
+      attrName: class
+      attrValue: 
+        - xmlizable: 
+          - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+          - MobileSmartSourceType: plain:sidebar__inner
+    ↓logoDiv [ngx.components.UIElement-1762801200005]: 
+      tagName: div
+      ↓Attr [ngx.components.UIAttribute-1762801200006]: 
+        attrName: class
+        attrValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:sidebar__logo
+      ↓logoImg [ngx.components.UIDynamicElement-1762801200007]: 
+        beanData: '{"ionBean":"Image","url":"source:{\"filter\":\"Asset\",\"project\":\"EspaceUnifie_SIRH\",\"input\":\"\",\"model\":{\"data\":[{\"asset\":\"''assets\\\/home\\\/logo-urssaf-sidebar.svg''\"}],\"path\":\"\",\"prefix\":\"\",\"suffix\":\"\",\"custom\":\"\",\"useCustom\":false}}"}'
+        selfClose: true
+        tagName: img
+    ↓navSection [ngx.components.UIElement-1762801200008]: 
+      tagName: nav
+      ↓Attr [ngx.components.UIAttribute-1762801200009]: 
+        attrName: class
+        attrValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:sidebar__nav
+      ↓btnHome [ngx.components.UIElement-1762801200010]: 
+        tagName: button
+        ↓Attr [ngx.components.UIAttribute-1762801200011]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:nav-item
+        ↓Attr1 [ngx.components.UIAttribute-1762801200012]: 
+          attrName: aria-label
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:Accueil
+        ↓iconHome [ngx.components.UIDynamicElement-1762801200013]: 
+          beanData: '{"ionBean":"Image","url":"source:{\"filter\":\"Asset\",\"project\":\"EspaceUnifie_SIRH\",\"input\":\"\",\"model\":{\"data\":[{\"asset\":\"''assets\\\/home\\\/icon-nav-home.svg''\"}],\"path\":\"\",\"prefix\":\"\",\"suffix\":\"\",\"custom\":\"\",\"useCustom\":false}}"}'
+          selfClose: true
+          tagName: img
+      ↓btnApps [ngx.components.UIElement-1762801200014]: 
+        tagName: button
+        ↓Attr [ngx.components.UIAttribute-1762801200015]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:nav-item
+        ↓Attr1 [ngx.components.UIAttribute-1762801200016]: 
+          attrName: aria-label
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:Applications
+        ↓iconApps [ngx.components.UIDynamicElement-1762801200017]: 
+          beanData: '{"ionBean":"Image","url":"source:{\"filter\":\"Asset\",\"project\":\"EspaceUnifie_SIRH\",\"input\":\"\",\"model\":{\"data\":[{\"asset\":\"''assets\\\/home\\\/icon-nav-applications.svg''\"}],\"path\":\"\",\"prefix\":\"\",\"suffix\":\"\",\"custom\":\"\",\"useCustom\":false}}"}'
+          selfClose: true
+          tagName: img
+      ↓labelDemandes [ngx.components.UIElement-1762801200018]: 
+        tagName: label
+        ↓Attr [ngx.components.UIAttribute-1762801200019]: 
+          attrName: for
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:nav-formulaires-toggle
+        ↓Attr1 [ngx.components.UIAttribute-1762801200020]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:nav-item nav-item--toggle
+        ↓Attr2 [ngx.components.UIAttribute-1762801200021]: 
+          attrName: aria-label
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:Demandes
+        ↓iconDemandes [ngx.components.UIDynamicElement-1762801200022]: 
+          beanData: '{"ionBean":"Image","url":"source:{\"filter\":\"Asset\",\"project\":\"EspaceUnifie_SIRH\",\"input\":\"\",\"model\":{\"data\":[{\"asset\":\"''assets\\\/home\\\/icon-nav-demandes.svg''\"}],\"path\":\"\",\"prefix\":\"\",\"suffix\":\"\",\"custom\":\"\",\"useCustom\":false}}"}'
+          selfClose: true
+          tagName: img
+      ↓btnSettings [ngx.components.UIElement-1762801200023]: 
+        tagName: button
+        ↓Attr [ngx.components.UIAttribute-1762801200024]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:nav-item
+        ↓Attr1 [ngx.components.UIAttribute-1762801200025]: 
+          attrName: aria-label
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:Paramètres
+        ↓iconSettings [ngx.components.UIDynamicElement-1762801200026]: 
+          beanData: '{"ionBean":"Image","url":"source:{\"filter\":\"Asset\",\"project\":\"EspaceUnifie_SIRH\",\"input\":\"\",\"model\":{\"data\":[{\"asset\":\"''assets\\\/home\\\/icon-nav-settings.svg''\"}],\"path\":\"\",\"prefix\":\"\",\"suffix\":\"\",\"custom\":\"\",\"useCustom\":false}}"}'
+          selfClose: true
+          tagName: img
+    ↓actionsDiv [ngx.components.UIElement-1762801200027]: 
+      tagName: div
+      ↓Attr [ngx.components.UIAttribute-1762801200028]: 
+        attrName: class
+        attrValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:sidebar__actions
+      ↓labelChatbot [ngx.components.UIElement-1762801200029]: 
+        tagName: label
+        ↓Attr [ngx.components.UIAttribute-1762801200030]: 
+          attrName: for
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:chatbot-toggle
+        ↓Attr1 [ngx.components.UIAttribute-1762801200031]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:nav-item nav-item--chatbot
+        ↓Attr2 [ngx.components.UIAttribute-1762801200032]: 
+          attrName: aria-label
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:Assistant
+        ↓iconChatbot [ngx.components.UIDynamicElement-1762801200033]: 
+          beanData: '{"ionBean":"Image","url":"source:{\"filter\":\"Asset\",\"project\":\"EspaceUnifie_SIRH\",\"input\":\"\",\"model\":{\"data\":[{\"asset\":\"''assets\\\/home\\\/icon-nav-search.svg''\"}],\"path\":\"\",\"prefix\":\"\",\"suffix\":\"\",\"custom\":\"\",\"useCustom\":false}}"}'
+          selfClose: true
+          tagName: img
+      ↓labelNotif [ngx.components.UIElement-1762801200034]: 
+        tagName: label
+        ↓Attr [ngx.components.UIAttribute-1762801200035]: 
+          attrName: for
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:notifications-toggle
+        ↓Attr1 [ngx.components.UIAttribute-1762801200036]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:nav-item nav-item--notification
+        ↓Attr2 [ngx.components.UIAttribute-1762801200037]: 
+          attrName: aria-label
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:Notifications
+        ↓iconNotif [ngx.components.UIDynamicElement-1762801200038]: 
+          beanData: '{"ionBean":"Image","url":"source:{\"filter\":\"Asset\",\"project\":\"EspaceUnifie_SIRH\",\"input\":\"\",\"model\":{\"data\":[{\"asset\":\"''assets\\\/home\\\/icon-nav-notifications.svg''\"}],\"path\":\"\",\"prefix\":\"\",\"suffix\":\"\",\"custom\":\"\",\"useCustom\":false}}"}'
+          selfClose: true
+          tagName: img
+        ↓badgeNotif [ngx.components.UIElement-1762801200039]: 
+          tagName: span
+          ↓Attr [ngx.components.UIAttribute-1762801200040]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:notification-badge
+      ↓profileDiv [ngx.components.UIElement-1762801200041]: 
+        tagName: div
+        ↓Attr [ngx.components.UIAttribute-1762801200042]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:nav-item nav-item--profile
+        ↓Attr1 [ngx.components.UIAttribute-1762801200043]: 
+          attrName: aria-label
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:Profil
+        ↓iconProfile [ngx.components.UIDynamicElement-1762801200044]: 
+          beanData: '{"ionBean":"Image","url":"source:{\"filter\":\"Asset\",\"project\":\"EspaceUnifie_SIRH\",\"input\":\"\",\"model\":{\"data\":[{\"asset\":\"''assets\\\/home\\\/profile-pic-10.png''\"}],\"path\":\"\",\"prefix\":\"\",\"suffix\":\"\",\"custom\":\"\",\"useCustom\":false}}"}'
+          selfClose: true
+          tagName: img
+↓Style [ngx.components.UIStyle-1762801200045]: 
+  styleContent: 
+    - xmlizable: 
+      - ↑classname: com.twinsoft.convertigo.beans.common.FormatedContent
+      - com.twinsoft.convertigo.beans.common.FormatedContent: 
+        →: |
+          '.sidebar {
+            padding: 16px 0px 32px 25px;
+            display: flex;
+            flex-direction: row;
+            gap: 32px;
+            align-items: flex-start;
+            justify-content: center;
+            flex-shrink: 0;
+            position: relative;
+            width: 80px;
+            min-width: 80px;
+            min-height: 100vh;
+          }
+          
+          .sidebar__inner {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            flex-shrink: 0;
+            position: sticky;
+            top: 0;
+            height: calc(100vh - 48px);
+            max-height: calc(100vh - 48px);
+          }
+          
+          .sidebar__logo {
+            display: flex;
+            flex-direction: row;
+            gap: 8px;
+            align-items: center;
+            justify-content: flex-start;
+            flex-shrink: 0;
+            position: relative;
+            margin-top: 14px;
+            padding-top: 0px;
+          }
+          
+          .sidebar__logo img {
+            width: 40px;
+            height: 40px;
+            position: relative;
+            overflow: visible;
+          }
+          
+          .sidebar__nav {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+            align-items: flex-start;
+            justify-content: flex-start;
+            flex-shrink: 0;
+            position: relative;
+          }
+          
+          .nav-item {
+            background: transparent;
+            border-radius: 10px;
+            padding: 10px;
+            display: flex;
+            flex-direction: row;
+            gap: 10px;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            position: relative;
+            width: 44px;
+            height: 44px;
+            border: none;
+            cursor: pointer;
+          }
+          
+          .nav-item--toggle {
+            cursor: pointer;
+          }
+          
+          .nav-item:hover {
+            background: #e6e9ec;
+          }
+          
+          .nav-item--active {
+            background: #e6e9ec;
+          }
+          
+          .nav-item img {
+            width: 24px;
+            height: 24px;
+            position: relative;
+            overflow: visible;
+          }
+          
+          .sidebar__actions {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            align-items: center;
+            justify-content: flex-start;
+            align-self: stretch;
+            flex-shrink: 0;
+            position: relative;
+          }
+          
+          .nav-item--notification {
+            position: relative;
+          }
+          
+          .notification-badge {
+            background: #d10310;
+            border-radius: 50%;
+            flex-shrink: 0;
+            width: 12px;
+            height: 12px;
+            position: absolute;
+            right: 8px;
+            top: 8px;
+            aspect-ratio: 1;
+          }
+          
+          .nav-item--chatbot {
+            cursor: pointer;
+          }
+          
+          .nav-item--notification {
+            cursor: pointer;
+          }
+          
+          .nav-item--profile img {
+            border-radius: 10000px;
+            width: 35px;
+            height: 35px;
+            position: relative;
+            object-fit: cover;
+            aspect-ratio: 1;
+          }
+          '

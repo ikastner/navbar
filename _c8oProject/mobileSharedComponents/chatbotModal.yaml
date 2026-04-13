@@ -1,0 +1,336 @@
+comment: Composant Modale Chatbot pour Espace Unifié SIRH
+↓suggestions [ngx.components.UICompVariable-1762700400001]: 
+  comment: Array des suggestions du chatbot
+  value: '["Mes heures supplémentaires", "Statut de ma demande de badge", "Réserver un parking", "Aide et documentation"]'
+↓userName [ngx.components.UICompVariable-1762700400002]: 
+  comment: Nom de l utilisateur pour le message de bienvenue
+  value: '''Romain'''
+↓onSuggestionClick [ngx.components.UICompEvent-1762700400003]: 
+  attrName: onSuggestionClick
+  comment: Événement émis quand une suggestion est cliquée - Retourne {suggestion}
+↓modalContainer [ngx.components.UIElement-1762700400004]: 
+  tagName: div
+  ↓Attr [ngx.components.UIAttribute-1762700400005]: 
+    attrName: class
+    attrValue: 
+      - xmlizable: 
+        - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+        - MobileSmartSourceType: plain:chatbot-modal
+  ↓modalHeader [ngx.components.UIElement-1762700400006]: 
+    tagName: div
+    ↓Attr [ngx.components.UIAttribute-1762700400007]: 
+      attrName: class
+      attrValue: 
+        - xmlizable: 
+          - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+          - MobileSmartSourceType: plain:chatbot-modal__header
+    ↓title [ngx.components.UIElement-1762700400008]: 
+      tagName: h3
+      ↓Attr [ngx.components.UIAttribute-1762700400009]: 
+        attrName: class
+        attrValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:chatbot-modal__title
+      ↓Text [ngx.components.UIText-1762700400010]: 
+        textValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:Assistant SIRH
+  ↓modalBody [ngx.components.UIElement-1762700400011]: 
+    tagName: div
+    ↓Attr [ngx.components.UIAttribute-1762700400012]: 
+      attrName: class
+      attrValue: 
+        - xmlizable: 
+          - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+          - MobileSmartSourceType: plain:chatbot-modal__messages
+    ↓welcomeMsg [ngx.components.UIElement-1762700400013]: 
+      tagName: p
+      ↓Attr [ngx.components.UIAttribute-1762700400014]: 
+        attrName: class
+        attrValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:chatbot-welcome
+      ↓Text [ngx.components.UIText-1762700400015]: 
+        textValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: script:'Bonjour ' + this.userName + ' ! 👋'
+      ↓br [ngx.components.UIElement-1762700400016]: 
+        selfClose: true
+        tagName: br
+      ↓Text1 [ngx.components.UIText-1762700400017]: 
+        textValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:Comment puis-je vous aider aujourd'hui ?
+    ↓suggestionsDiv [ngx.components.UIElement-1762700400018]: 
+      tagName: div
+      ↓Attr [ngx.components.UIAttribute-1762700400019]: 
+        attrName: class
+        attrValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:chatbot-suggestions
+      ↓suggestionBtn [ngx.components.UIElement-1762700400020]: 
+        tagName: button
+        ↓AttrNgFor [ngx.components.UIAttribute-1762700400021]: 
+          attrName: '*ngFor'
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:let sugg of suggestions
+        ↓Attr [ngx.components.UIAttribute-1762700400022]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:chatbot-suggestion
+        ↓Text [ngx.components.UIText-1762700400023]: 
+          textValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: script:sugg
+  ↓modalInput [ngx.components.UIElement-1762700400024]: 
+    tagName: div
+    ↓Attr [ngx.components.UIAttribute-1762700400025]: 
+      attrName: class
+      attrValue: 
+        - xmlizable: 
+          - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+          - MobileSmartSourceType: plain:chatbot-modal__input
+    ↓input [ngx.components.UIElement-1762700400026]: 
+      selfClose: true
+      tagName: input
+      ↓Attr [ngx.components.UIAttribute-1762700400027]: 
+        attrName: type
+        attrValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:text
+      ↓Attr1 [ngx.components.UIAttribute-1762700400028]: 
+        attrName: class
+        attrValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:chatbot-input
+      ↓Attr2 [ngx.components.UIAttribute-1762700400029]: 
+        attrName: placeholder
+        attrValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:Posez votre question...
+    ↓sendBtn [ngx.components.UIElement-1762700400030]: 
+      tagName: button
+      ↓Attr [ngx.components.UIAttribute-1762700400031]: 
+        attrName: class
+        attrValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:chatbot-send
+      ↓svg [ngx.components.UIElement-1762700400032]: 
+        tagName: svg
+        ↓Attr [ngx.components.UIAttribute-1762700400033]: 
+          attrName: width
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:20
+        ↓Attr1 [ngx.components.UIAttribute-1762700400034]: 
+          attrName: height
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:20
+        ↓Attr2 [ngx.components.UIAttribute-1762700400035]: 
+          attrName: viewBox
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:0 0 24 24
+        ↓Attr3 [ngx.components.UIAttribute-1762700400036]: 
+          attrName: fill
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:none
+        ↓path [ngx.components.UIElement-1762700400037]: 
+          tagName: path
+          ↓Attr [ngx.components.UIAttribute-1762700400038]: 
+            attrName: d
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z
+          ↓Attr1 [ngx.components.UIAttribute-1762700400039]: 
+            attrName: stroke
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:currentColor
+          ↓Attr2 [ngx.components.UIAttribute-1762700400040]: 
+            attrName: stroke-width
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:2
+          ↓Attr3 [ngx.components.UIAttribute-1762700400041]: 
+            attrName: stroke-linecap
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:round
+          ↓Attr4 [ngx.components.UIAttribute-1762700400042]: 
+            attrName: stroke-linejoin
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:round
+↓Style [ngx.components.UIStyle-1762700400043]: 
+  styleContent: 
+    - xmlizable: 
+      - ↑classname: com.twinsoft.convertigo.beans.common.FormatedContent
+      - com.twinsoft.convertigo.beans.common.FormatedContent: 
+        →: |
+          '.chatbot-modal {
+            position: fixed;
+            left: 92px;
+            bottom: 200px;
+            width: 320px;
+            background: #ffffff;
+            border-radius: 16px;
+            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.15), 0 0 0 1px rgba(0, 0, 0, 0.05);
+            z-index: 1500;
+            display: flex;
+            flex-direction: column;
+            opacity: 0;
+            visibility: hidden;
+            transform: scale(0.95) translateY(10px);
+            transform-origin: bottom left;
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+            overflow: hidden;
+          }
+          
+          .chatbot-modal__header {
+            padding: 16px 20px 12px;
+            border-bottom: 1px solid #f0f0f0;
+            flex-shrink: 0;
+            background: linear-gradient(to bottom, #ffffff 0%, #fafbfc 100%);
+          }
+          
+          .chatbot-modal__title {
+            font-family: "Roboto-Bold", sans-serif;
+            font-size: 18px;
+            font-weight: 700;
+            color: #212529;
+            margin: 0;
+          }
+          
+          .chatbot-modal__messages {
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            background: #ffffff;
+          }
+          
+          .chatbot-welcome {
+            font-family: "Roboto-Regular", sans-serif;
+            font-size: 14px;
+            color: #495057;
+            margin: 0;
+            line-height: 1.6;
+            padding-bottom: 4px;
+          }
+          
+          .chatbot-suggestions {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+          }
+          
+          .chatbot-suggestion {
+            background: #f8f9fa;
+            border: 1px solid #e6e9ec;
+            border-radius: 8px;
+            padding: 12px 16px;
+            font-family: "Roboto-Regular", sans-serif;
+            font-size: 14px;
+            color: #495057;
+            cursor: pointer;
+            transition: all 0.15s ease;
+            text-align: left;
+          }
+          
+          .chatbot-suggestion:hover {
+            background: #1a428a;
+            color: #ffffff;
+            border-color: #1a428a;
+            transform: translateX(4px);
+          }
+          
+          .chatbot-modal__input {
+            padding: 16px 20px;
+            border-top: 1px solid #f0f0f0;
+            display: flex;
+            gap: 12px;
+            align-items: center;
+            flex-shrink: 0;
+            background: #ffffff;
+          }
+          
+          .chatbot-input {
+            flex: 1;
+            border: 1px solid #e6e9ec;
+            border-radius: 20px;
+            padding: 10px 16px;
+            font-family: "Roboto-Regular", sans-serif;
+            font-size: 14px;
+            color: #212529;
+            outline: none;
+            transition: all 0.15s ease;
+          }
+          
+          .chatbot-input:focus {
+            border-color: #0071ce;
+            box-shadow: 0 0 0 3px rgba(0, 113, 206, 0.1);
+          }
+          
+          .chatbot-input::placeholder {
+            color: #adb5bd;
+          }
+          
+          .chatbot-send {
+            background: #1a428a;
+            border: none;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #ffffff;
+            cursor: pointer;
+            flex-shrink: 0;
+            transition: all 0.15s ease;
+          }
+          
+          .chatbot-send:hover {
+            background: #0071ce;
+            transform: scale(1.05);
+          }
+          
+          .chatbot-send:active {
+            transform: scale(0.95);
+          }'
+↓Style1 [ngx.components.UIStyle-1762700400043]: 
+  styleContent: 
+    - xmlizable: 
+      - ↑classname: com.twinsoft.convertigo.beans.common.FormatedContent
+      - com.twinsoft.convertigo.beans.common.FormatedContent: 
+        →: |
+          '.chatbot-toggle {
+            display: none;
+          }'

@@ -1,0 +1,225 @@
+comment: Composant Footer URSSAF pour Espace Unifié SIRH
+↓copyrightText [ngx.components.UICompVariable-1762700300001]: 
+  comment: Texte du copyright
+  value: '''Espace Unifié version 1.0.2'''
+↓copyrightSubText [ngx.components.UICompVariable-1762700300002]: 
+  comment: Sous-texte du copyright
+  value: '''Urssaf Caisse nationale DRH/DAFA-RAD 2025-2026'''
+↓footerElement [ngx.components.UIElement-1762700300003]: 
+  tagName: footer
+  ↓Attr [ngx.components.UIAttribute-1762700300004]: 
+    attrName: class
+    attrValue: 
+      - xmlizable: 
+        - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+        - MobileSmartSourceType: plain:footer
+  ↓logoDiv [ngx.components.UIElement-1762700300005]: 
+    tagName: div
+    ↓Attr [ngx.components.UIAttribute-1762700300006]: 
+      attrName: class
+      attrValue: 
+        - xmlizable: 
+          - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+          - MobileSmartSourceType: plain:footer__logo
+    ↓logoImg [ngx.components.UIElement-1762700300007]: 
+      selfClose: true
+      tagName: img
+      ↓Attr [ngx.components.UIAttribute-1762700300008]: 
+        attrName: src
+        attrValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:assets/home/logo-urssaf-footer-container.svg
+      ↓Attr1 [ngx.components.UIAttribute-1762700300009]: 
+        attrName: alt
+        attrValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:Logo URSSAF
+  ↓navElement [ngx.components.UIElement-1762700300010]: 
+    tagName: nav
+    ↓Attr [ngx.components.UIAttribute-1762700300011]: 
+      attrName: class
+      attrValue: 
+        - xmlizable: 
+          - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+          - MobileSmartSourceType: plain:footer__nav
+    ↓link1 [ngx.components.UIElement-1762700300012]: 
+      tagName: a
+      ↓Attr [ngx.components.UIAttribute-1762700300013]: 
+        attrName: href
+        attrValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:#
+      ↓Attr1 [ngx.components.UIAttribute-1762700300014]: 
+        attrName: class
+        attrValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:footer__link
+      ↓Text [ngx.components.UIText-1762700300015]: 
+        textValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:RGPD
+    ↓link2 [ngx.components.UIElement-1762700300016]: 
+      tagName: a
+      ↓Attr [ngx.components.UIAttribute-1762700300017]: 
+        attrName: href
+        attrValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:#
+      ↓Attr1 [ngx.components.UIAttribute-1762700300018]: 
+        attrName: class
+        attrValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:footer__link
+      ↓Text [ngx.components.UIText-1762700300019]: 
+        textValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:Assistance technique
+    ↓link3 [ngx.components.UIElement-1762700300020]: 
+      tagName: a
+      ↓Attr [ngx.components.UIAttribute-1762700300021]: 
+        attrName: href
+        attrValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:#
+      ↓Attr1 [ngx.components.UIAttribute-1762700300022]: 
+        attrName: class
+        attrValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:footer__link
+      ↓Text [ngx.components.UIText-1762700300023]: 
+        textValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:Aide (À propos)
+  ↓copyrightDiv [ngx.components.UIElement-1762700300024]: 
+    tagName: div
+    ↓Attr [ngx.components.UIAttribute-1762700300025]: 
+      attrName: class
+      attrValue: 
+        - xmlizable: 
+          - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+          - MobileSmartSourceType: plain:footer__copyright
+    ↓Text [ngx.components.UIText-1762700300026]: 
+      textValue: 
+        - xmlizable: 
+          - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+          - MobileSmartSourceType: script:this.copyrightText
+    ↓br [ngx.components.UIElement-1762700300027]: 
+      selfClose: true
+      tagName: br
+    ↓Text1 [ngx.components.UIText-1762700300028]: 
+      textValue: 
+        - xmlizable: 
+          - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+          - MobileSmartSourceType: script:this.copyrightSubText
+↓Style [ngx.components.UIStyle-1762700300029]: 
+  styleContent: 
+    - xmlizable: 
+      - ↑classname: com.twinsoft.convertigo.beans.common.FormatedContent
+      - com.twinsoft.convertigo.beans.common.FormatedContent: 
+        →: |
+          '.footer {
+            background: #1a428a;
+            padding: 24px 32px 24px 32px;
+            display: flex;
+            flex-direction: row;
+            row-gap: 24px;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            align-content: center;
+            align-self: stretch;
+            flex-shrink: 0;
+            position: relative;
+            overflow: hidden;
+          }
+          
+          .footer__logo {
+            flex-shrink: 0;
+            width: 113px;
+            height: 21.08px;
+            position: relative;
+            overflow: hidden;
+            aspect-ratio: 113/21.08;
+          }
+          
+          .footer__logo img {
+            max-width: 100%;
+            height: auto;
+          }
+          
+          .footer__nav {
+            display: flex;
+            flex-direction: row;
+            gap: 80px;
+            row-gap: 24px;
+            align-items: center;
+            justify-content: flex-start;
+            flex-wrap: wrap;
+            align-content: center;
+            flex: 1;
+            min-width: 220px;
+            max-width: 540px;
+            position: relative;
+          }
+          
+          .footer__link {
+            color: #ffffff;
+            text-align: left;
+            font-family: "Roboto-Medium", sans-serif;
+            font-size: 16px;
+            font-weight: 500;
+            text-decoration: underline;
+            position: relative;
+            flex: 1;
+            padding: 8px 12px 8px 12px;
+            display: inline-flex;
+            justify-content: center;
+            min-width: 66px;
+          }
+          
+          .footer__link:hover {
+            opacity: 0.8;
+          }
+          
+          .footer__copyright {
+            color: #ffffff;
+            text-align: right;
+            font-family: "Roboto-Bold", sans-serif;
+            font-size: 14px;
+            font-weight: 700;
+            position: relative;
+            flex: 1;
+            min-width: 220px;
+            max-width: 377px;
+          }
+          
+          @media (max-width: 768px) {
+            .footer {
+              flex-direction: column;
+              align-items: flex-start;
+              padding: 16px 24px;
+              gap: 16px;
+            }
+            
+            .footer__nav {
+              flex-direction: column;
+              gap: 12px;
+              max-width: 100%;
+            }
+            
+            .footer__copyright {
+              text-align: left;
+              max-width: 100%;
+            }
+          }'

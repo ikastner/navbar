@@ -1,0 +1,3722 @@
+comment: Layout Complet - Checkboxes + Navbar + Formulaires + Modales (tout sauf favoris et footer)
+↓suggestions [ngx.components.UICompVariable-1762900100001]: 
+  comment: Array des suggestions du chatbot
+  value: '["Mes heures supplémentaires", "Statut de ma demande de badge", "Réserver un parking", "Aide et documentation"]'
+↓userName [ngx.components.UICompVariable-1762900100002]: 
+  comment: Nom de l utilisateur
+  value: '''Romain'''
+↓notifications [ngx.components.UICompVariable-1762900100003]: 
+  comment: Array des notifications
+  value: '[]'
+↓onSuggestionClick [ngx.components.UICompEvent-1762900100004]: 
+  attrName: onSuggestionClick
+  comment: Événement émis quand une suggestion est cliquée
+↓onNotificationClick [ngx.components.UICompEvent-1762900100005]: 
+  attrName: onNotificationClick
+  comment: Événement émis quand une notification est cliquée
+↓layoutWrapper [ngx.components.UIElement-1762900100006]: 
+  tagName: div
+  ↓Attr [ngx.components.UIAttribute-1762900100007]: 
+    attrName: class
+    attrValue: 
+      - xmlizable: 
+        - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+        - MobileSmartSourceType: plain:layout-wrapper
+  ↓input [ngx.components.UIElement-1762442902211]: 
+    selfClose: true
+    tagName: input
+    ↓Attr [ngx.components.UIAttribute-1762442902214]: 
+      attrName: type
+      attrValue: 
+        - xmlizable: 
+          - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+          - MobileSmartSourceType: plain:checkbox
+    ↓Attr1 [ngx.components.UIAttribute-1762442902217]: 
+      attrName: id
+      attrValue: 
+        - xmlizable: 
+          - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+          - MobileSmartSourceType: plain:nav-formulaires-toggle
+    ↓Attr2 [ngx.components.UIAttribute-1762442902220]: 
+      attrName: class
+      attrValue: 
+        - xmlizable: 
+          - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+          - MobileSmartSourceType: plain:nav-formulaires-toggle
+  ↓input1 [ngx.components.UIElement-1762442902223]: 
+    selfClose: true
+    tagName: input
+    ↓Attr [ngx.components.UIAttribute-1762442902226]: 
+      attrName: type
+      attrValue: 
+        - xmlizable: 
+          - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+          - MobileSmartSourceType: plain:checkbox
+    ↓Attr1 [ngx.components.UIAttribute-1762442902229]: 
+      attrName: id
+      attrValue: 
+        - xmlizable: 
+          - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+          - MobileSmartSourceType: plain:favorites-toggle
+    ↓Attr2 [ngx.components.UIAttribute-1762442902232]: 
+      attrName: class
+      attrValue: 
+        - xmlizable: 
+          - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+          - MobileSmartSourceType: plain:favorites-toggle
+    ↓Attr3 [ngx.components.UIAttribute-1762442902235]: 
+      attrName: checked
+      attrValue: 
+        - xmlizable: 
+          - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+          - MobileSmartSourceType: plain:
+  ↓input2 [ngx.components.UIElement-1762442902238]: 
+    selfClose: true
+    tagName: input
+    ↓Attr [ngx.components.UIAttribute-1762442902241]: 
+      attrName: type
+      attrValue: 
+        - xmlizable: 
+          - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+          - MobileSmartSourceType: plain:checkbox
+    ↓Attr1 [ngx.components.UIAttribute-1762442902244]: 
+      attrName: id
+      attrValue: 
+        - xmlizable: 
+          - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+          - MobileSmartSourceType: plain:notifications-toggle
+    ↓Attr2 [ngx.components.UIAttribute-1762442902247]: 
+      attrName: class
+      attrValue: 
+        - xmlizable: 
+          - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+          - MobileSmartSourceType: plain:notifications-toggle
+  ↓input3 [ngx.components.UIElement-1762442902250]: 
+    selfClose: true
+    tagName: input
+    ↓Attr [ngx.components.UIAttribute-1762442902253]: 
+      attrName: type
+      attrValue: 
+        - xmlizable: 
+          - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+          - MobileSmartSourceType: plain:checkbox
+    ↓Attr1 [ngx.components.UIAttribute-1762442902256]: 
+      attrName: id
+      attrValue: 
+        - xmlizable: 
+          - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+          - MobileSmartSourceType: plain:chatbot-toggle
+    ↓Attr2 [ngx.components.UIAttribute-1762442902259]: 
+      attrName: class
+      attrValue: 
+        - xmlizable: 
+          - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+          - MobileSmartSourceType: plain:chatbot-toggle
+  ↓div [ngx.components.UIElement-1762442902262]: 
+    tagName: div
+    ↓Attr [ngx.components.UIAttribute-1762442902265]: 
+      attrName: class
+      attrValue: 
+        - xmlizable: 
+          - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+          - MobileSmartSourceType: plain:app-container
+    ↓aside [ngx.components.UIElement-1762442902268]: 
+      tagName: aside
+      ↓Attr [ngx.components.UIAttribute-1762442902271]: 
+        attrName: class
+        attrValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:sidebar
+      ↓div [ngx.components.UIElement-1762442902274]: 
+        tagName: div
+        ↓Attr [ngx.components.UIAttribute-1762442902277]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:sidebar__inner
+        ↓div [ngx.components.UIElement-1762442902280]: 
+          tagName: div
+          ↓Attr [ngx.components.UIAttribute-1762442902283]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:sidebar__logo
+          ↓Image [ngx.components.UIDynamicElement-1762442902286]: 
+            beanData: '{"ionBean":"Image","url":"source:{\"filter\":\"Asset\",\"project\":\"EspaceUnifie_SIRH\",\"input\":\"\",\"model\":{\"data\":[{\"asset\":\"''assets\\\/home\\\/logo-urssaf-sidebar.svg''\"}],\"path\":\"\",\"prefix\":\"\",\"suffix\":\"\",\"custom\":\"\",\"useCustom\":false}}"}'
+            selfClose: true
+            tagName: img
+        ↓nav [ngx.components.UIElement-1762442902289]: 
+          tagName: nav
+          ↓Attr [ngx.components.UIAttribute-1762442902292]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:sidebar__nav
+          ↓button [ngx.components.UIElement-1762442902295]: 
+            tagName: button
+            ↓Attr [ngx.components.UIAttribute-1762442902298]: 
+              attrName: class
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:nav-item
+            ↓Attr1 [ngx.components.UIAttribute-1762442902301]: 
+              attrName: aria-label
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:Accueil
+            ↓Image [ngx.components.UIDynamicElement-1762442902304]: 
+              beanData: '{"ionBean":"Image","url":"source:{\"filter\":\"Asset\",\"project\":\"EspaceUnifie_SIRH\",\"input\":\"\",\"model\":{\"data\":[{\"asset\":\"''assets\\\/home\\\/icon-nav-home.svg''\"}],\"path\":\"\",\"prefix\":\"\",\"suffix\":\"\",\"custom\":\"\",\"useCustom\":false}}"}'
+              selfClose: true
+              tagName: img
+          ↓button1 [ngx.components.UIElement-1762442902307]: 
+            tagName: button
+            ↓Attr [ngx.components.UIAttribute-1762442902310]: 
+              attrName: class
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:nav-item
+            ↓Attr1 [ngx.components.UIAttribute-1762442902313]: 
+              attrName: aria-label
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:Applications
+            ↓Image [ngx.components.UIDynamicElement-1762442902316]: 
+              beanData: '{"ionBean":"Image","url":"source:{\"filter\":\"Asset\",\"project\":\"EspaceUnifie_SIRH\",\"input\":\"\",\"model\":{\"data\":[{\"asset\":\"''assets\\\/home\\\/icon-nav-applications.svg''\"}],\"path\":\"\",\"prefix\":\"\",\"suffix\":\"\",\"custom\":\"\",\"useCustom\":false}}"}'
+              selfClose: true
+              tagName: img
+            ↓Event [ngx.components.UIControlEvent-1762614603829]: 
+              ↓PushPage [ngx.components.UIDynamicAction-1762614610332]: 
+                beanData: '{"ionBean":"PushPageAction","page":"plain:EspaceUnifie_SIRH.Application.NgxApp.Accueil"}'
+          ↓label [ngx.components.UIElement-1762442902319]: 
+            tagName: label
+            ↓Attr [ngx.components.UIAttribute-1762442902322]: 
+              attrName: for
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:nav-formulaires-toggle
+            ↓Attr1 [ngx.components.UIAttribute-1762442902325]: 
+              attrName: class
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:nav-item nav-item--toggle
+            ↓Attr2 [ngx.components.UIAttribute-1762442902328]: 
+              attrName: aria-label
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:Demandes
+            ↓Image [ngx.components.UIDynamicElement-1762442902331]: 
+              beanData: '{"ionBean":"Image","url":"source:{\"filter\":\"Asset\",\"project\":\"EspaceUnifie_SIRH\",\"input\":\"\",\"model\":{\"data\":[{\"asset\":\"''assets\\\/home\\\/icon-nav-demandes.svg''\"}],\"path\":\"\",\"prefix\":\"\",\"suffix\":\"\",\"custom\":\"\",\"useCustom\":false}}"}'
+              selfClose: true
+              tagName: img
+          ↓button2 [ngx.components.UIElement-1762442902334]: 
+            tagName: button
+            ↓Attr [ngx.components.UIAttribute-1762442902337]: 
+              attrName: class
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:nav-item
+            ↓Attr1 [ngx.components.UIAttribute-1762442902340]: 
+              attrName: aria-label
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:Paramètres
+            ↓Image [ngx.components.UIDynamicElement-1762442902343]: 
+              beanData: '{"ionBean":"Image","url":"source:{\"filter\":\"Asset\",\"project\":\"EspaceUnifie_SIRH\",\"input\":\"\",\"model\":{\"data\":[{\"asset\":\"''assets\\\/home\\\/icon-nav-settings.svg''\"}],\"path\":\"\",\"prefix\":\"\",\"suffix\":\"\",\"custom\":\"\",\"useCustom\":false}}"}'
+              selfClose: true
+              tagName: img
+        ↓div1 [ngx.components.UIElement-1762442902346]: 
+          tagName: div
+          ↓Attr [ngx.components.UIAttribute-1762442902349]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:sidebar__actions
+          ↓label [ngx.components.UIElement-1762442902352]: 
+            tagName: label
+            ↓Attr [ngx.components.UIAttribute-1762442902355]: 
+              attrName: for
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:chatbot-toggle
+            ↓Attr1 [ngx.components.UIAttribute-1762442902358]: 
+              attrName: class
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:nav-item nav-item--chatbot
+            ↓Attr2 [ngx.components.UIAttribute-1762442902361]: 
+              attrName: aria-label
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:Assistant
+            ↓Image [ngx.components.UIDynamicElement-1762442902364]: 
+              beanData: '{"ionBean":"Image","url":"source:{\"filter\":\"Asset\",\"project\":\"EspaceUnifie_SIRH\",\"input\":\"\",\"model\":{\"data\":[{\"asset\":\"''assets\\\/home\\\/icon-nav-search.svg''\"}],\"path\":\"\",\"prefix\":\"\",\"suffix\":\"\",\"custom\":\"\",\"useCustom\":false}}"}'
+              selfClose: true
+              tagName: img
+          ↓label1 [ngx.components.UIElement-1762442902367]: 
+            tagName: label
+            ↓Attr [ngx.components.UIAttribute-1762442902370]: 
+              attrName: for
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:notifications-toggle
+            ↓Attr1 [ngx.components.UIAttribute-1762442902373]: 
+              attrName: class
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:nav-item nav-item--notification
+            ↓Attr2 [ngx.components.UIAttribute-1762442902376]: 
+              attrName: aria-label
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:Notifications
+            ↓Image [ngx.components.UIDynamicElement-1762442902379]: 
+              beanData: '{"ionBean":"Image","url":"source:{\"filter\":\"Asset\",\"project\":\"EspaceUnifie_SIRH\",\"input\":\"\",\"model\":{\"data\":[{\"asset\":\"''assets\\\/home\\\/icon-nav-notifications.svg''\"}],\"path\":\"\",\"prefix\":\"\",\"suffix\":\"\",\"custom\":\"\",\"useCustom\":false}}"}'
+              selfClose: true
+              tagName: img
+            ↓span [ngx.components.UIElement-1762442902382]: 
+              tagName: span
+              ↓Attr [ngx.components.UIAttribute-1762442902385]: 
+                attrName: class
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:notification-badge
+          ↓div [ngx.components.UIElement-1762442902388]: 
+            tagName: div
+            ↓Attr [ngx.components.UIAttribute-1762442902391]: 
+              attrName: class
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:nav-item nav-item--profile
+            ↓Attr1 [ngx.components.UIAttribute-1762442902394]: 
+              attrName: aria-label
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:Profil
+            ↓Image [ngx.components.UIDynamicElement-1762442902397]: 
+              beanData: '{"ionBean":"Image","url":"source:{\"filter\":\"Asset\",\"project\":\"EspaceUnifie_SIRH\",\"input\":\"\",\"model\":{\"data\":[{\"asset\":\"''assets\\\/home\\\/profile-pic-10.png''\"}],\"path\":\"\",\"prefix\":\"\",\"suffix\":\"\",\"custom\":\"\",\"useCustom\":false}}"}'
+              selfClose: true
+              tagName: img
+    ↓div [ngx.components.UIElement-1762442902400]: 
+      tagName: div
+      ↓Attr [ngx.components.UIAttribute-1762442902403]: 
+        attrName: class
+        attrValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:chatbot-modal
+      ↓div [ngx.components.UIElement-1762442902406]: 
+        tagName: div
+        ↓Attr [ngx.components.UIAttribute-1762442902409]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:chatbot-modal__header
+        ↓h3 [ngx.components.UIElement-1762442902412]: 
+          tagName: h3
+          ↓Attr [ngx.components.UIAttribute-1762442902415]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:chatbot-modal__title
+          ↓Text [ngx.components.UIText-1762442902418]: 
+            textValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:Assistant SIRH
+      ↓div1 [ngx.components.UIElement-1762442902421]: 
+        tagName: div
+        ↓Attr [ngx.components.UIAttribute-1762442902424]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:chatbot-modal__messages
+        ↓p [ngx.components.UIElement-1762442902427]: 
+          tagName: p
+          ↓Attr [ngx.components.UIAttribute-1762442902430]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:chatbot-welcome
+          ↓Text [ngx.components.UIText-1762442902433]: 
+            textValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: script:'Bonjour ' + this.userName + ' ! 👋'
+          ↓br [ngx.components.UIElement-1762442902436]: 
+            selfClose: true
+            tagName: br
+          ↓Text1 [ngx.components.UIText-1762442902439]: 
+            textValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:Comment puis-je vous aider aujourd'hui ?
+        ↓div [ngx.components.UIElement-1762442902442]: 
+          tagName: div
+          ↓Attr [ngx.components.UIAttribute-1762442902445]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:chatbot-suggestions
+          ↓button [ngx.components.UIElement-1762900100200]: 
+            tagName: button
+            ↓AttrNgFor [ngx.components.UIAttribute-1762900100201]: 
+              attrName: '*ngFor'
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:let sugg of suggestions
+            ↓Attr [ngx.components.UIAttribute-1762900100202]: 
+              attrName: class
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:chatbot-suggestion
+            ↓AttrClick [ngx.components.UIAttribute-1762900100203]: 
+              attrName: (click)
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: 'script:this.onSuggestionClick.emit({suggestion: sugg})'
+            ↓Text [ngx.components.UIText-1762900100204]: 
+              textValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: script:sugg
+      ↓div2 [ngx.components.UIElement-1762442902484]: 
+        tagName: div
+        ↓Attr [ngx.components.UIAttribute-1762442902487]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:chatbot-modal__input
+        ↓input [ngx.components.UIElement-1762442902490]: 
+          selfClose: true
+          tagName: input
+          ↓Attr [ngx.components.UIAttribute-1762442902493]: 
+            attrName: type
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:text
+          ↓Attr1 [ngx.components.UIAttribute-1762442902496]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:chatbot-input
+          ↓Attr2 [ngx.components.UIAttribute-1762442902499]: 
+            attrName: placeholder
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:Posez votre question...
+        ↓button [ngx.components.UIElement-1762442902502]: 
+          tagName: button
+          ↓Attr [ngx.components.UIAttribute-1762442902505]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:chatbot-send
+          ↓svg [ngx.components.UIElement-1762442902508]: 
+            tagName: svg
+            ↓Attr [ngx.components.UIAttribute-1762442902511]: 
+              attrName: width
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:20
+            ↓Attr1 [ngx.components.UIAttribute-1762442902514]: 
+              attrName: height
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:20
+            ↓Attr2 [ngx.components.UIAttribute-1762442902517]: 
+              attrName: viewbox
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:0 0 24 24
+            ↓Attr3 [ngx.components.UIAttribute-1762442902520]: 
+              attrName: fill
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:none
+            ↓path [ngx.components.UIElement-1762442902523]: 
+              tagName: path
+              ↓Attr [ngx.components.UIAttribute-1762442902526]: 
+                attrName: d
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z
+              ↓Attr1 [ngx.components.UIAttribute-1762442902529]: 
+                attrName: stroke
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:currentColor
+              ↓Attr2 [ngx.components.UIAttribute-1762442902532]: 
+                attrName: stroke-width
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:2
+              ↓Attr3 [ngx.components.UIAttribute-1762442902535]: 
+                attrName: stroke-linecap
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:round
+              ↓Attr4 [ngx.components.UIAttribute-1762442902538]: 
+                attrName: stroke-linejoin
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:round
+    ↓div1 [ngx.components.UIElement-1762442902541]: 
+      tagName: div
+      ↓Attr [ngx.components.UIAttribute-1762442902544]: 
+        attrName: class
+        attrValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:notifications-modal
+      ↓div [ngx.components.UIElement-1762442902547]: 
+        tagName: div
+        ↓Attr [ngx.components.UIAttribute-1762442902550]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:notifications-modal__header
+        ↓h3 [ngx.components.UIElement-1762442902553]: 
+          tagName: h3
+          ↓Attr [ngx.components.UIAttribute-1762442902556]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:notifications-modal__title
+          ↓Text [ngx.components.UIText-1762442902559]: 
+            textValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:Notifications
+        ↓button [ngx.components.UIElement-1762442902562]: 
+          tagName: button
+          ↓Attr [ngx.components.UIAttribute-1762442902565]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:notifications-modal__mark-all
+          ↓Text [ngx.components.UIText-1762442902568]: 
+            textValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:Tout marquer comme lu
+      ↓div1 [ngx.components.UIElement-1762442902571]: 
+        tagName: div
+        ↓Attr [ngx.components.UIAttribute-1762442902574]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:notifications-modal__tabs
+        ↓button [ngx.components.UIElement-1762442902577]: 
+          tagName: button
+          ↓Attr [ngx.components.UIAttribute-1762442902580]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:notifications-tab notifications-tab--active
+          ↓Text [ngx.components.UIText-1762442902583]: 
+            textValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:Toutes
+        ↓button1 [ngx.components.UIElement-1762442902586]: 
+          tagName: button
+          ↓Attr [ngx.components.UIAttribute-1762442902589]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:notifications-tab
+          ↓Text [ngx.components.UIText-1762442902592]: 
+            textValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:Non lues
+      ↓div2 [ngx.components.UIElement-1762442902595]: 
+        tagName: div
+        ↓Attr [ngx.components.UIAttribute-1762442902598]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:notifications-modal__list
+        ↓notifItem [ngx.components.UIElement-1762900100300]: 
+          tagName: div
+          ↓AttrNgFor [ngx.components.UIAttribute-1762900100301]: 
+            attrName: '*ngFor'
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:let notif of notifications
+          ↓Attr [ngx.components.UIAttribute-1762900100302]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:notification-item
+          ↓AttrClick [ngx.components.UIAttribute-1762900100303]: 
+            attrName: (click)
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: 'script:this.onNotificationClick.emit({notification: notif})'
+          ↓iconDiv [ngx.components.UIElement-1762900100304]: 
+            tagName: div
+            ↓Attr [ngx.components.UIAttribute-1762900100305]: 
+              attrName: '[class]'
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: script:'notification-item__icon notification-item__icon--' + notif.iconType
+            ↓svg [ngx.components.UIElement-1762900100306]: 
+              tagName: svg
+              ↓Attr [ngx.components.UIAttribute-1762900100307]: 
+                attrName: width
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:20
+              ↓Attr1 [ngx.components.UIAttribute-1762900100308]: 
+                attrName: height
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:20
+              ↓Attr2 [ngx.components.UIAttribute-1762900100309]: 
+                attrName: viewBox
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:0 0 24 24
+              ↓Attr3 [ngx.components.UIAttribute-1762900100310]: 
+                attrName: fill
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:none
+              ↓Text [ngx.components.UIText-1762900100311]: 
+                textValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:📋
+          ↓contentDiv [ngx.components.UIElement-1762900100312]: 
+            tagName: div
+            ↓Attr [ngx.components.UIAttribute-1762900100313]: 
+              attrName: class
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:notification-item__content
+            ↓titleH4 [ngx.components.UIElement-1762900100314]: 
+              tagName: h4
+              ↓Attr [ngx.components.UIAttribute-1762900100315]: 
+                attrName: class
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:notification-item__title
+              ↓Text [ngx.components.UIText-1762900100316]: 
+                textValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: script:notif.title
+            ↓descP [ngx.components.UIElement-1762900100317]: 
+              tagName: p
+              ↓Attr [ngx.components.UIAttribute-1762900100318]: 
+                attrName: class
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:notification-item__desc
+              ↓Text [ngx.components.UIText-1762900100319]: 
+                textValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: script:notif.desc
+          ↓arrowSvg [ngx.components.UIElement-1762900100320]: 
+            tagName: svg
+            ↓Attr [ngx.components.UIAttribute-1762900100321]: 
+              attrName: class
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:notification-item__arrow
+            ↓Attr1 [ngx.components.UIAttribute-1762900100322]: 
+              attrName: width
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:20
+            ↓Attr2 [ngx.components.UIAttribute-1762900100323]: 
+              attrName: height
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:20
+            ↓Attr3 [ngx.components.UIAttribute-1762900100324]: 
+              attrName: viewBox
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:0 0 24 24
+            ↓Attr4 [ngx.components.UIAttribute-1762900100325]: 
+              attrName: fill
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:none
+            ↓path [ngx.components.UIElement-1762900100326]: 
+              tagName: path
+              ↓Attr [ngx.components.UIAttribute-1762900100327]: 
+                attrName: d
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:M9 18l6-6-6-6
+              ↓Attr1 [ngx.components.UIAttribute-1762900100328]: 
+                attrName: stroke
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:currentColor
+              ↓Attr2 [ngx.components.UIAttribute-1762900100329]: 
+                attrName: stroke-width
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:2
+              ↓Attr3 [ngx.components.UIAttribute-1762900100330]: 
+                attrName: stroke-linecap
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:round
+      ↓div3 [ngx.components.UIElement-1762442903165]: 
+        tagName: div
+        ↓Attr [ngx.components.UIAttribute-1762442903168]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:notifications-modal__footer
+        ↓button [ngx.components.UIElement-1762442903171]: 
+          tagName: button
+          ↓Attr [ngx.components.UIAttribute-1762442903174]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:notifications-modal__see-all
+          ↓Text [ngx.components.UIText-1762442903177]: 
+            textValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:Tout voir
+    ↓section [ngx.components.UIElement-1762442903180]: 
+      tagName: section
+      ↓Attr [ngx.components.UIAttribute-1762442903183]: 
+        attrName: class
+        attrValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:formulaires-content
+      ↓header [ngx.components.UIElement-1762442903186]: 
+        tagName: header
+        ↓Attr [ngx.components.UIAttribute-1762442903189]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:formulaires-header
+        ↓div [ngx.components.UIElement-1762442903192]: 
+          tagName: div
+          ↓Attr [ngx.components.UIAttribute-1762442903195]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:formulaires-title-wrapper
+          ↓h1 [ngx.components.UIElement-1762442903198]: 
+            tagName: h1
+            ↓Attr [ngx.components.UIAttribute-1762442903201]: 
+              attrName: class
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:formulaires-title
+            ↓Text [ngx.components.UIText-1762442903204]: 
+              textValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:Formulaires
+        ↓label [ngx.components.UIElement-1762442903207]: 
+          tagName: label
+          ↓Attr [ngx.components.UIAttribute-1762442903210]: 
+            attrName: for
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:nav-formulaires-toggle
+          ↓Attr1 [ngx.components.UIAttribute-1762442903213]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:formulaires-back
+          ↓Attr2 [ngx.components.UIAttribute-1762442903216]: 
+            attrName: aria-label
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:Retour
+          ↓Image [ngx.components.UIDynamicElement-1762442903219]: 
+            beanData: '{"ionBean":"Image","url":"source:{\"filter\":\"Asset\",\"project\":\"oburo__front\",\"input\":\"\",\"model\":{\"data\":[{\"asset\":\"''assets\\\/icon_512x512.png''\"}],\"path\":\"\",\"prefix\":\"\",\"suffix\":\"\",\"custom\":\"\",\"useCustom\":false}"}'
+            selfClose: true
+            tagName: img
+      ↓div [ngx.components.UIElement-1762442903222]: 
+        tagName: div
+        ↓Attr [ngx.components.UIAttribute-1762442903225]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:formulaires-search
+        ↓Image [ngx.components.UIDynamicElement-1762442903228]: 
+          beanData: '{"ionBean":"Image","url":"source:{\"filter\":\"Asset\",\"project\":\"oburo__front\",\"input\":\"\",\"model\":{\"data\":[{\"asset\":\"''assets\\\/icon_512x512.png''\"}],\"path\":\"\",\"prefix\":\"\",\"suffix\":\"\",\"custom\":\"\",\"useCustom\":false}"}'
+          selfClose: true
+          tagName: img
+        ↓input [ngx.components.UIElement-1762442903231]: 
+          selfClose: true
+          tagName: input
+          ↓Attr [ngx.components.UIAttribute-1762442903234]: 
+            attrName: type
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:text
+          ↓Attr1 [ngx.components.UIAttribute-1762442903237]: 
+            attrName: placeholder
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:Rechercher dans formulaires...
+          ↓Attr2 [ngx.components.UIAttribute-1762442903240]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:formulaires-search-input
+      ↓nav [ngx.components.UIElement-1762442903243]: 
+        tagName: nav
+        ↓Attr [ngx.components.UIAttribute-1762442903246]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:formulaires-nav
+        ↓details [ngx.components.UIElement-1762442903249]: 
+          tagName: details
+          ↓Attr [ngx.components.UIAttribute-1762442903252]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:form-category
+          ↓Attr1 [ngx.components.UIAttribute-1762442903255]: 
+            attrName: open
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:
+          ↓summary [ngx.components.UIElement-1762442903258]: 
+            tagName: summary
+            ↓Attr [ngx.components.UIAttribute-1762442903261]: 
+              attrName: class
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:form-category-header
+            ↓Image [ngx.components.UIDynamicElement-1762442903264]: 
+              beanData: '{"ionBean":"Image","url":"source:{\"filter\":\"Asset\",\"project\":\"oburo__front\",\"input\":\"\",\"model\":{\"data\":[{\"asset\":\"''assets\\\/icon_512x512.png''\"}],\"path\":\"\",\"prefix\":\"\",\"suffix\":\"\",\"custom\":\"\",\"useCustom\":false}"}'
+              selfClose: true
+              tagName: img
+            ↓span [ngx.components.UIElement-1762442903267]: 
+              tagName: span
+              ↓Text [ngx.components.UIText-1762442903270]: 
+                textValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:Demande de badge
+          ↓div [ngx.components.UIElement-1762442903273]: 
+            tagName: div
+            ↓Attr [ngx.components.UIAttribute-1762442903276]: 
+              attrName: class
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:form-category-items
+            ↓a [ngx.components.UIElement-1762442903279]: 
+              tagName: a
+              ↓Attr [ngx.components.UIAttribute-1762442903282]: 
+                attrName: href
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:path-to-tdb
+              ↓Attr1 [ngx.components.UIAttribute-1762442903285]: 
+                attrName: class
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:form-item
+              ↓Text [ngx.components.UIText-1762442903288]: 
+                textValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:Tableau de bord
+            ↓a1 [ngx.components.UIElement-1762442903291]: 
+              tagName: a
+              ↓Attr [ngx.components.UIAttribute-1762442903294]: 
+                attrName: href
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:#
+              ↓Attr1 [ngx.components.UIAttribute-1762442903297]: 
+                attrName: class
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:form-item form-item--active
+              ↓Text [ngx.components.UIText-1762442903300]: 
+                textValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:Nouvelle demande
+        ↓details1 [ngx.components.UIElement-1762442903303]: 
+          tagName: details
+          ↓Attr [ngx.components.UIAttribute-1762442903306]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:form-category
+          ↓summary [ngx.components.UIElement-1762442903309]: 
+            tagName: summary
+            ↓Attr [ngx.components.UIAttribute-1762442903312]: 
+              attrName: class
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:form-category-header
+            ↓Image [ngx.components.UIDynamicElement-1762442903315]: 
+              beanData: '{"ionBean":"Image","url":"source:{\"filter\":\"Asset\",\"project\":\"oburo__front\",\"input\":\"\",\"model\":{\"data\":[{\"asset\":\"''assets\\\/icon_512x512.png''\"}],\"path\":\"\",\"prefix\":\"\",\"suffix\":\"\",\"custom\":\"\",\"useCustom\":false}"}'
+              selfClose: true
+              tagName: img
+            ↓span [ngx.components.UIElement-1762442903318]: 
+              tagName: span
+              ↓Text [ngx.components.UIText-1762442903321]: 
+                textValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:Parking
+          ↓div [ngx.components.UIElement-1762442903324]: 
+            tagName: div
+            ↓Attr [ngx.components.UIAttribute-1762442903327]: 
+              attrName: class
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:form-category-items
+            ↓a [ngx.components.UIElement-1762442903330]: 
+              tagName: a
+              ↓Attr [ngx.components.UIAttribute-1762442903333]: 
+                attrName: href
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:#
+              ↓Attr1 [ngx.components.UIAttribute-1762442903336]: 
+                attrName: class
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:form-item
+              ↓Text [ngx.components.UIText-1762442903339]: 
+                textValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:Tableau de bord
+            ↓a1 [ngx.components.UIElement-1762442903342]: 
+              tagName: a
+              ↓Attr [ngx.components.UIAttribute-1762442903345]: 
+                attrName: href
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:#
+              ↓Attr1 [ngx.components.UIAttribute-1762442903348]: 
+                attrName: class
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:form-item
+              ↓Text [ngx.components.UIText-1762442903351]: 
+                textValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:Nouvelle demande
+        ↓details2 [ngx.components.UIElement-1762442903354]: 
+          tagName: details
+          ↓Attr [ngx.components.UIAttribute-1762442903357]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:form-category
+          ↓summary [ngx.components.UIElement-1762442903360]: 
+            tagName: summary
+            ↓Attr [ngx.components.UIAttribute-1762442903363]: 
+              attrName: class
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:form-category-header
+            ↓Image [ngx.components.UIDynamicElement-1762442903366]: 
+              beanData: '{"ionBean":"Image","url":"source:{\"filter\":\"Asset\",\"project\":\"oburo__front\",\"input\":\"\",\"model\":{\"data\":[{\"asset\":\"''assets\\\/icon_512x512.png''\"}],\"path\":\"\",\"prefix\":\"\",\"suffix\":\"\",\"custom\":\"\",\"useCustom\":false}"}'
+              selfClose: true
+              tagName: img
+            ↓span [ngx.components.UIElement-1762442903369]: 
+              tagName: span
+              ↓Text [ngx.components.UIText-1762442903372]: 
+                textValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:Heures Supp
+          ↓div [ngx.components.UIElement-1762442903375]: 
+            tagName: div
+            ↓Attr [ngx.components.UIAttribute-1762442903378]: 
+              attrName: class
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:form-category-items
+            ↓a [ngx.components.UIElement-1762442903381]: 
+              tagName: a
+              ↓Attr [ngx.components.UIAttribute-1762442903384]: 
+                attrName: href
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:#
+              ↓Attr1 [ngx.components.UIAttribute-1762442903387]: 
+                attrName: class
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:form-item
+              ↓Text [ngx.components.UIText-1762442903390]: 
+                textValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:Tableau de bord
+            ↓a1 [ngx.components.UIElement-1762442903393]: 
+              tagName: a
+              ↓Attr [ngx.components.UIAttribute-1762442903396]: 
+                attrName: href
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:#
+              ↓Attr1 [ngx.components.UIAttribute-1762442903399]: 
+                attrName: class
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:form-item
+              ↓Text [ngx.components.UIText-1762442903402]: 
+                textValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:Nouvelle demande
+        ↓details3 [ngx.components.UIElement-1762442903405]: 
+          tagName: details
+          ↓Attr [ngx.components.UIAttribute-1762442903408]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:form-category
+          ↓summary [ngx.components.UIElement-1762442903411]: 
+            tagName: summary
+            ↓Attr [ngx.components.UIAttribute-1762442903414]: 
+              attrName: class
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:form-category-header
+            ↓Image [ngx.components.UIDynamicElement-1762442903417]: 
+              beanData: '{"ionBean":"Image","url":"source:{\"filter\":\"Asset\",\"project\":\"oburo__front\",\"input\":\"\",\"model\":{\"data\":[{\"asset\":\"''assets\\\/icon_512x512.png''\"}],\"path\":\"\",\"prefix\":\"\",\"suffix\":\"\",\"custom\":\"\",\"useCustom\":false}"}'
+              selfClose: true
+              tagName: img
+            ↓span [ngx.components.UIElement-1762442903420]: 
+              tagName: span
+              ↓Text [ngx.components.UIText-1762442903423]: 
+                textValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:Forfait annuel en jours
+          ↓div [ngx.components.UIElement-1762442903426]: 
+            tagName: div
+            ↓Attr [ngx.components.UIAttribute-1762442903429]: 
+              attrName: class
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:form-category-items
+            ↓a [ngx.components.UIElement-1762442903432]: 
+              tagName: a
+              ↓Attr [ngx.components.UIAttribute-1762442903435]: 
+                attrName: href
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:#
+              ↓Attr1 [ngx.components.UIAttribute-1762442903438]: 
+                attrName: class
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:form-item
+              ↓Text [ngx.components.UIText-1762442903441]: 
+                textValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:Tableau de bord
+            ↓a1 [ngx.components.UIElement-1762442903444]: 
+              tagName: a
+              ↓Attr [ngx.components.UIAttribute-1762442903447]: 
+                attrName: href
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:#
+              ↓Attr1 [ngx.components.UIAttribute-1762442903450]: 
+                attrName: class
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:form-item
+              ↓Text [ngx.components.UIText-1762442903453]: 
+                textValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:Nouvelle demande
+        ↓details4 [ngx.components.UIElement-1762442903456]: 
+          tagName: details
+          ↓Attr [ngx.components.UIAttribute-1762442903459]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:form-category
+          ↓summary [ngx.components.UIElement-1762442903462]: 
+            tagName: summary
+            ↓Attr [ngx.components.UIAttribute-1762442903465]: 
+              attrName: class
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:form-category-header
+            ↓Image [ngx.components.UIDynamicElement-1762442903468]: 
+              beanData: '{"ionBean":"Image","url":"source:{\"filter\":\"Asset\",\"project\":\"oburo__front\",\"input\":\"\",\"model\":{\"data\":[{\"asset\":\"''assets\\\/icon_512x512.png''\"}],\"path\":\"\",\"prefix\":\"\",\"suffix\":\"\",\"custom\":\"\",\"useCustom\":false}"}'
+              selfClose: true
+              tagName: img
+            ↓span [ngx.components.UIElement-1762442903471]: 
+              tagName: span
+              ↓Text [ngx.components.UIText-1762442903474]: 
+                textValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:Travail à distance
+          ↓div [ngx.components.UIElement-1762442903477]: 
+            tagName: div
+            ↓Attr [ngx.components.UIAttribute-1762442903480]: 
+              attrName: class
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:form-category-items
+            ↓a [ngx.components.UIElement-1762442903483]: 
+              tagName: a
+              ↓Attr [ngx.components.UIAttribute-1762442903486]: 
+                attrName: href
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:#
+              ↓Attr1 [ngx.components.UIAttribute-1762442903489]: 
+                attrName: class
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:form-item
+              ↓Text [ngx.components.UIText-1762442903492]: 
+                textValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:Tableau de bord
+            ↓a1 [ngx.components.UIElement-1762442903495]: 
+              tagName: a
+              ↓Attr [ngx.components.UIAttribute-1762442903498]: 
+                attrName: href
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:#
+              ↓Attr1 [ngx.components.UIAttribute-1762442903501]: 
+                attrName: class
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:form-item
+              ↓Text [ngx.components.UIText-1762442903504]: 
+                textValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:Nouvelle demande
+        ↓details5 [ngx.components.UIElement-1762442903507]: 
+          tagName: details
+          ↓Attr [ngx.components.UIAttribute-1762442903510]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:form-category
+          ↓summary [ngx.components.UIElement-1762442903513]: 
+            tagName: summary
+            ↓Attr [ngx.components.UIAttribute-1762442903516]: 
+              attrName: class
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:form-category-header
+            ↓Image [ngx.components.UIDynamicElement-1762442903519]: 
+              beanData: '{"ionBean":"Image","url":"source:{\"filter\":\"Asset\",\"project\":\"oburo__front\",\"input\":\"\",\"model\":{\"data\":[{\"asset\":\"''assets\\\/icon_512x512.png''\"}],\"path\":\"\",\"prefix\":\"\",\"suffix\":\"\",\"custom\":\"\",\"useCustom\":false}"}'
+              selfClose: true
+              tagName: img
+            ↓span [ngx.components.UIElement-1762442903522]: 
+              tagName: span
+              ↓Text [ngx.components.UIText-1762442903525]: 
+                textValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:Temps compensatoire
+          ↓div [ngx.components.UIElement-1762442903528]: 
+            tagName: div
+            ↓Attr [ngx.components.UIAttribute-1762442903531]: 
+              attrName: class
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:form-category-items
+            ↓a [ngx.components.UIElement-1762442903534]: 
+              tagName: a
+              ↓Attr [ngx.components.UIAttribute-1762442903537]: 
+                attrName: href
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:#
+              ↓Attr1 [ngx.components.UIAttribute-1762442903540]: 
+                attrName: class
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:form-item
+              ↓Text [ngx.components.UIText-1762442903543]: 
+                textValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:Tableau de bord
+            ↓a1 [ngx.components.UIElement-1762442903546]: 
+              tagName: a
+              ↓Attr [ngx.components.UIAttribute-1762442903549]: 
+                attrName: href
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:#
+              ↓Attr1 [ngx.components.UIAttribute-1762442903552]: 
+                attrName: class
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:form-item
+              ↓Text [ngx.components.UIText-1762442903555]: 
+                textValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:Nouvelle demande
+        ↓details6 [ngx.components.UIElement-1762442903558]: 
+          tagName: details
+          ↓Attr [ngx.components.UIAttribute-1762442903561]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:form-category
+          ↓summary [ngx.components.UIElement-1762442903564]: 
+            tagName: summary
+            ↓Attr [ngx.components.UIAttribute-1762442903567]: 
+              attrName: class
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:form-category-header
+            ↓Image [ngx.components.UIDynamicElement-1762442903570]: 
+              beanData: '{"ionBean":"Image","url":"source:{\"filter\":\"Asset\",\"project\":\"oburo__front\",\"input\":\"\",\"model\":{\"data\":[{\"asset\":\"''assets\\\/icon_512x512.png''\"}],\"path\":\"\",\"prefix\":\"\",\"suffix\":\"\",\"custom\":\"\",\"useCustom\":false}"}'
+              selfClose: true
+              tagName: img
+            ↓span [ngx.components.UIElement-1762442903573]: 
+              tagName: span
+              ↓Text [ngx.components.UIText-1762442903576]: 
+                textValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:Mobilités durables
+          ↓div [ngx.components.UIElement-1762442903579]: 
+            tagName: div
+            ↓Attr [ngx.components.UIAttribute-1762442903582]: 
+              attrName: class
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:form-category-items
+            ↓a [ngx.components.UIElement-1762442903585]: 
+              tagName: a
+              ↓Attr [ngx.components.UIAttribute-1762442903588]: 
+                attrName: href
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:#
+              ↓Attr1 [ngx.components.UIAttribute-1762442903591]: 
+                attrName: class
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:form-item
+              ↓Text [ngx.components.UIText-1762442903594]: 
+                textValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:Tableau de bord
+            ↓a1 [ngx.components.UIElement-1762442903597]: 
+              tagName: a
+              ↓Attr [ngx.components.UIAttribute-1762442903600]: 
+                attrName: href
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:#
+              ↓Attr1 [ngx.components.UIAttribute-1762442903603]: 
+                attrName: class
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:form-item
+              ↓Text [ngx.components.UIText-1762442903606]: 
+                textValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:Nouvelle demande
+        ↓details7 [ngx.components.UIElement-1762442903609]: 
+          tagName: details
+          ↓Attr [ngx.components.UIAttribute-1762442903612]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:form-category
+          ↓summary [ngx.components.UIElement-1762442903615]: 
+            tagName: summary
+            ↓Attr [ngx.components.UIAttribute-1762442903618]: 
+              attrName: class
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:form-category-header
+            ↓Image [ngx.components.UIDynamicElement-1762442903621]: 
+              beanData: '{"ionBean":"Image","url":"source:{\"filter\":\"Asset\",\"project\":\"oburo__front\",\"input\":\"\",\"model\":{\"data\":[{\"asset\":\"''assets\\\/icon_512x512.png''\"}],\"path\":\"\",\"prefix\":\"\",\"suffix\":\"\",\"custom\":\"\",\"useCustom\":false}"}'
+              selfClose: true
+              tagName: img
+            ↓span [ngx.components.UIElement-1762442903624]: 
+              tagName: span
+              ↓Text [ngx.components.UIText-1762442903627]: 
+                textValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:Demande d'intervention
+          ↓div [ngx.components.UIElement-1762442903630]: 
+            tagName: div
+            ↓Attr [ngx.components.UIAttribute-1762442903633]: 
+              attrName: class
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:form-category-items
+            ↓a [ngx.components.UIElement-1762442903636]: 
+              tagName: a
+              ↓Attr [ngx.components.UIAttribute-1762442903639]: 
+                attrName: href
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:#
+              ↓Attr1 [ngx.components.UIAttribute-1762442903642]: 
+                attrName: class
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:form-item
+              ↓Text [ngx.components.UIText-1762442903645]: 
+                textValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:Tableau de bord
+            ↓a1 [ngx.components.UIElement-1762442903648]: 
+              tagName: a
+              ↓Attr [ngx.components.UIAttribute-1762442903651]: 
+                attrName: href
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:#
+              ↓Attr1 [ngx.components.UIAttribute-1762442903654]: 
+                attrName: class
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:form-item
+              ↓Text [ngx.components.UIText-1762442903657]: 
+                textValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:Nouvelle demande
+        ↓details8 [ngx.components.UIElement-1762442903660]: 
+          tagName: details
+          ↓Attr [ngx.components.UIAttribute-1762442903663]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:form-category
+          ↓summary [ngx.components.UIElement-1762442903666]: 
+            tagName: summary
+            ↓Attr [ngx.components.UIAttribute-1762442903669]: 
+              attrName: class
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:form-category-header
+            ↓Image [ngx.components.UIDynamicElement-1762442903672]: 
+              beanData: '{"ionBean":"Image","url":"source:{\"filter\":\"Asset\",\"project\":\"oburo__front\",\"input\":\"\",\"model\":{\"data\":[{\"asset\":\"''assets\\\/icon_512x512.png''\"}],\"path\":\"\",\"prefix\":\"\",\"suffix\":\"\",\"custom\":\"\",\"useCustom\":false}"}'
+              selfClose: true
+              tagName: img
+            ↓span [ngx.components.UIElement-1762442903675]: 
+              tagName: span
+              ↓Text [ngx.components.UIText-1762442903678]: 
+                textValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:Demande de mobilier
+          ↓div [ngx.components.UIElement-1762442903681]: 
+            tagName: div
+            ↓Attr [ngx.components.UIAttribute-1762442903684]: 
+              attrName: class
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:form-category-items
+            ↓a [ngx.components.UIElement-1762442903687]: 
+              tagName: a
+              ↓Attr [ngx.components.UIAttribute-1762442903690]: 
+                attrName: href
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:#
+              ↓Attr1 [ngx.components.UIAttribute-1762442903693]: 
+                attrName: class
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:form-item
+              ↓Text [ngx.components.UIText-1762442903696]: 
+                textValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:Tableau de bord
+            ↓a1 [ngx.components.UIElement-1762442903699]: 
+              tagName: a
+              ↓Attr [ngx.components.UIAttribute-1762442903702]: 
+                attrName: href
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:#
+              ↓Attr1 [ngx.components.UIAttribute-1762442903705]: 
+                attrName: class
+                attrValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:form-item
+              ↓Text [ngx.components.UIText-1762442903708]: 
+                textValue: 
+                  - xmlizable: 
+                    - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                    - MobileSmartSourceType: plain:Nouvelle demande
+    ↓mainPlaceholder [ngx.components.UIElement-1762900100200]: 
+      tagName: main
+      ↓Attr [ngx.components.UIAttribute-1762900100201]: 
+        attrName: class
+        attrValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:main-content main-content-placeholder
+↓Style [ngx.components.UIStyle-1762900100100]: 
+  styleContent: 
+    - xmlizable: 
+      - ↑classname: com.twinsoft.convertigo.beans.common.FormatedContent
+      - com.twinsoft.convertigo.beans.common.FormatedContent: 
+        →: |
+          '/* ==========================================================================
+             RESET & BASE STYLES
+             ========================================================================== */
+          
+          *, *::before, *::after {
+            box-sizing: border-box;
+          }
+          
+          body,
+          body * {
+            margin: 0;
+            padding: 0;
+            border: none;
+            text-decoration: none;
+            background: none;
+            -webkit-font-smoothing: antialiased;
+          }
+          
+          menu, ol, ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+          }
+          
+          html {
+            font-size: 16px;
+          }
+          
+          /* Layout wrapper - remplace body dans le composant */
+          .layout-wrapper {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+          }
+          
+          body {
+            font-family: -apple-system, BlinkMacSystemFont, ''Segoe UI'', ''Roboto'', sans-serif;
+            line-height: 1.5;
+            color: #212529;
+            background-color: #ffffff;
+          }
+          
+          img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+          }
+          
+          button {
+            cursor: pointer;
+            font-family: inherit;
+          }
+          
+          a {
+            color: inherit;
+          }
+          
+          /* ==========================================================================
+             LAYOUT
+             ========================================================================== */
+          
+          .nav-formulaires-toggle {
+            display: none;
+          }
+          
+          .app-container {
+            display: flex;
+            flex-direction: row;
+            gap: 0px;
+            align-items: stretch;
+            justify-content: flex-start;
+            flex: 1;
+            position: relative;
+            padding-right: 240px; /* Espace pour favoris ouverts */
+            transition: padding-right 0.3s ease;
+            overflow: visible; /* Important pour que la sidebar favoris soit visible */
+            min-height: 100vh;
+          }
+          
+          /* Par défaut, afficher Applications et masquer Formulaires */
+          .formulaires-content {
+            display: none;
+          }
+          
+          .main-content-placeholder {
+            display: none !important;
+          }
+          
+          .main-content {
+            display: flex;
+          }
+          
+          /* Afficher Formulaires quand nav-formulaires-toggle est checked */
+          .layout-wrapper #nav-formulaires-toggle:checked ~ .app-container .formulaires-content {
+            display: flex;
+          }
+          
+          /* Pas de changement de taille - les cartes restent à 305px fixe */
+          
+          /* État actif du bouton Demandes */
+          .layout-wrapper #nav-formulaires-toggle:checked ~ .app-container .sidebar label[for="nav-formulaires-toggle"] {
+            background: #e6e9ec;
+          }
+          
+          /* ==========================================================================
+             SIDEBAR
+             ========================================================================== */
+          
+          .sidebar {
+            padding: 16px 0px 32px 25px;
+            display: flex;
+            flex-direction: row;
+            gap: 32px;
+            align-items: flex-start;
+            justify-content: center;
+            flex-shrink: 0;
+            position: relative;
+            width: 80px; /* Cohérent avec la maquette */
+            min-width: 80px;
+            min-height: 100vh;
+            z-index: 100; /* Au-dessus du main */
+          }
+          
+          .sidebar__inner {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            flex-shrink: 0;
+            position: sticky;
+            top: 0;
+            height: calc(100vh - 48px);
+            max-height: calc(100vh - 48px);
+          }
+          
+          .sidebar__logo {
+            display: flex;
+            flex-direction: row;
+            gap: 8px;
+            align-items: center;
+            justify-content: flex-start;
+            flex-shrink: 0;
+            position: relative;
+            margin-top: 14px;
+            padding-top: 0px; /* Aligner avec le titre */
+          }
+          
+          .sidebar__logo img {
+            width: 40px; /* Même taille que celle demandée */
+            height: 40px;
+            position: relative;
+            overflow: visible;
+          }
+          
+          .sidebar__nav {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+            align-items: flex-start;
+            justify-content: flex-start;
+            flex-shrink: 0;
+            position: relative;
+          }
+          
+          .nav-item {
+            background: transparent;
+            border-radius: 10px;
+            padding: 10px;
+            display: flex;
+            flex-direction: row;
+            gap: 10px;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            position: relative;
+            width: 44px;
+            height: 44px;
+          }
+          
+          .nav-item--toggle {
+            cursor: pointer;
+          }
+          
+          .nav-item:hover {
+            background: #e6e9ec;
+          }
+          
+          .nav-item--active {
+            background: #e6e9ec;
+          }
+          
+          .icon-selector {
+            padding: 2px;
+            display: flex;
+            flex-direction: row;
+            gap: 10px;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            width: 28px;
+            height: 28px;
+            position: relative;
+          }
+          
+          .nav-item img {
+            width: 24px;
+            height: 24px;
+            position: relative;
+            overflow: visible;
+          }
+          
+          .sidebar__actions {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            align-items: center;
+            justify-content: flex-start;
+            align-self: stretch;
+            flex-shrink: 0;
+            position: relative;
+          }
+          
+          .nav-item--notification {
+            position: relative;
+          }
+          
+          .notification-badge {
+            background: #d10310;
+            border-radius: 50%;
+            flex-shrink: 0;
+            width: 12px;
+            height: 12px;
+            position: absolute;
+            right: 8px;
+            top: 8px;
+            aspect-ratio: 1;
+          }
+          
+          .nav-item--chatbot {
+            cursor: pointer;
+          }
+          
+          .nav-item--notification {
+            cursor: pointer;
+          }
+          
+          .nav-item--profile img {
+            border-radius: 10000px;
+            width: 35px;
+            height: 35px;
+            position: relative;
+            object-fit: cover;
+            aspect-ratio: 1;
+          }
+          
+          /* ==========================================================================
+             CHATBOT MODAL
+             ========================================================================== */
+          
+          .chatbot-toggle {
+            display: none;
+          }
+          
+          .chatbot-modal {
+            position: fixed;
+            left: 92px; /* Juste à côté de la sidebar */
+            bottom: 200px; /* Plus proche de l''icône chatbot */
+            width: 320px; /* Plus compact */
+            background: #ffffff;
+            border-radius: 16px;
+            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.15), 0 0 0 1px rgba(0, 0, 0, 0.05);
+            z-index: 1500; /* Au-dessus de tout */
+            display: flex;
+            flex-direction: column;
+            opacity: 0;
+            visibility: hidden;
+            transform: scale(0.95) translateY(10px);
+            transform-origin: bottom left;
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+            overflow: hidden;
+          }
+          
+          .layout-wrapper .chatbot-toggle:checked ~ .app-container .chatbot-modal {
+            opacity: 1;
+            visibility: visible;
+            transform: scale(1) translateY(0);
+          }
+          
+          .chatbot-modal__header {
+            padding: 16px 20px 12px;
+            border-bottom: 1px solid #f0f0f0;
+            flex-shrink: 0;
+            background: linear-gradient(to bottom, #ffffff 0%, #fafbfc 100%);
+          }
+          
+          .chatbot-modal__title {
+            font-family: "Roboto-Bold", sans-serif;
+            font-size: 18px;
+            font-weight: 700;
+            color: #212529;
+            margin: 0;
+          }
+          
+          .chatbot-modal__messages {
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            background: #ffffff;
+          }
+          
+          .chatbot-welcome {
+            font-family: "Roboto-Regular", sans-serif;
+            font-size: 14px;
+            color: #495057;
+            margin: 0;
+            line-height: 1.6;
+            padding-bottom: 4px;
+          }
+          
+          .chatbot-suggestions {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+          }
+          
+          .chatbot-suggestion {
+            background: #f8f9fa;
+            border: 1px solid #e6e9ec;
+            border-radius: 8px;
+            padding: 12px 16px;
+            font-family: "Roboto-Regular", sans-serif;
+            font-size: 14px;
+            color: #495057;
+            cursor: pointer;
+            transition: all 0.15s ease;
+            text-align: left;
+          }
+          
+          .chatbot-suggestion:hover {
+            background: #1a428a;
+            color: #ffffff;
+            border-color: #1a428a;
+            transform: translateX(4px);
+          }
+          
+          .chatbot-modal__input {
+            padding: 16px 20px;
+            border-top: 1px solid #f0f0f0;
+            display: flex;
+            gap: 12px;
+            align-items: center;
+            flex-shrink: 0;
+            background: #ffffff;
+          }
+          
+          .chatbot-input {
+            flex: 1;
+            border: 1px solid #e6e9ec;
+            border-radius: 20px;
+            padding: 10px 16px;
+            font-family: "Roboto-Regular", sans-serif;
+            font-size: 14px;
+            color: #212529;
+            outline: none;
+            transition: all 0.15s ease;
+          }
+          
+          .chatbot-input:focus {
+            border-color: #0071ce;
+            box-shadow: 0 0 0 3px rgba(0, 113, 206, 0.1);
+          }
+          
+          .chatbot-input::placeholder {
+            color: #adb5bd;
+          }
+          
+          .chatbot-send {
+            background: #1a428a;
+            border: none;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #ffffff;
+            cursor: pointer;
+            flex-shrink: 0;
+            transition: all 0.15s ease;
+          }
+          
+          .chatbot-send:hover {
+            background: #0071ce;
+            transform: scale(1.05);
+          }
+          
+          .chatbot-send:active {
+            transform: scale(0.95);
+          }
+          
+          /* ==========================================================================
+             NOTIFICATIONS MODAL
+             ========================================================================== */
+          
+          .notifications-toggle {
+            display: none;
+          }
+          
+          .notifications-modal {
+            position: fixed;
+            left: 92px; /* Juste à côté de la sidebar */
+            bottom: 140px; /* Aligné avec l''icône de notification */
+            width: 360px;
+            max-height: 520px;
+            background: #ffffff;
+            border-radius: 16px; /* Border radius amélioré */
+            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.15), 0 0 0 1px rgba(0, 0, 0, 0.05);
+            z-index: 1400; /* Modale au-dessus de la sidebar favoris */
+            display: flex;
+            flex-direction: column;
+            opacity: 0;
+            visibility: hidden;
+            transform: scale(0.95) translateY(10px);
+            transform-origin: bottom left;
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+            overflow: hidden; /* Important pour respecter le border-radius */
+          }
+          
+          .layout-wrapper .notifications-toggle:checked ~ .app-container .notifications-modal {
+            opacity: 1;
+            visibility: visible;
+            transform: scale(1) translateY(0);
+          }
+          
+          .notifications-modal__header {
+            padding: 16px 20px 12px;
+            border-bottom: 1px solid #f0f0f0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-shrink: 0;
+            background: linear-gradient(to bottom, #ffffff 0%, #fafbfc 100%);
+          }
+          
+          .notifications-modal__title {
+            font-family: "Roboto-Bold", sans-serif;
+            font-size: 18px;
+            font-weight: 700;
+            color: #212529;
+            margin: 0;
+          }
+          
+          .notifications-modal__mark-all {
+            background: none;
+            border: none;
+            color: #0071ce;
+            font-family: "Roboto-Medium", sans-serif;
+            font-size: 13px;
+            font-weight: 500;
+            cursor: pointer;
+            padding: 4px 8px;
+            border-radius: 6px;
+            transition: all 0.15s ease;
+          }
+          
+          .notifications-modal__mark-all:hover {
+            background: #e8f4ff;
+            transform: translateY(-1px);
+          }
+          
+          .notifications-modal__tabs {
+            display: flex;
+            gap: 6px;
+            padding: 12px 20px;
+            border-bottom: 1px solid #f0f0f0;
+            flex-shrink: 0;
+            background: #fafbfc;
+          }
+          
+          .notifications-tab {
+            background: transparent;
+            border: none;
+            padding: 6px 14px;
+            border-radius: 8px;
+            font-family: "Roboto-Medium", sans-serif;
+            font-size: 13px;
+            font-weight: 500;
+            color: #6c757d;
+            cursor: pointer;
+            transition: all 0.15s ease;
+          }
+          
+          .notifications-tab--active {
+            background: #ffffff;
+            color: #1a428a;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+          }
+          
+          .notifications-tab:hover:not(.notifications-tab--active) {
+            background: rgba(255, 255, 255, 0.6);
+            color: #495057;
+          }
+          
+          .notifications-modal__list {
+            flex: 1;
+            overflow-y: auto;
+            padding: 4px 0;
+          }
+          
+          .notification-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px 20px;
+            cursor: pointer;
+            transition: all 0.15s ease;
+            border-bottom: 1px solid #f5f5f5;
+            position: relative;
+          }
+          
+          .notification-item:last-child {
+            border-bottom: none;
+          }
+          
+          .notification-item:hover {
+            background: linear-gradient(to right, #f8f9fa 0%, #ffffff 100%);
+            transform: translateX(2px);
+          }
+          
+          .notification-item:hover .notification-item__arrow {
+            transform: translateX(2px);
+            color: #1a428a;
+          }
+          
+          .notification-item__icon {
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+          }
+          
+          .notification-item__icon--badge {
+            background: #dbe7ff;
+            color: #1a428a;
+          }
+          
+          .notification-item__icon--parking {
+            background: #dbe7ff;
+            color: #1a428a;
+          }
+          
+          .notification-item__icon--heuresup {
+            background: #1a428a;
+            color: #ffffff;
+          }
+          
+          .notification-item__icon--mobilite {
+            background: #b8f9bd;
+            color: #0d6e0d;
+          }
+          
+          .notification-item__icon--mobilier {
+            background: #ffd5b7;
+            color: #8b4513;
+          }
+          
+          .notification-item__content {
+            flex: 1;
+            min-width: 0;
+          }
+          
+          .notification-item__title {
+            font-family: "Roboto-Bold", sans-serif;
+            font-size: 14px;
+            font-weight: 700;
+            color: #212529;
+            margin: 0 0 3px 0;
+          }
+          
+          .notification-item__desc {
+            font-family: "Roboto-Regular", sans-serif;
+            font-size: 12px;
+            color: #6c757d;
+            margin: 0;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            line-height: 1.4;
+          }
+          
+          .notification-item__arrow {
+            color: #cbd5e0;
+            flex-shrink: 0;
+            transition: all 0.15s ease;
+          }
+          
+          .notifications-modal__footer {
+            padding: 12px 20px;
+            border-top: 1px solid #f0f0f0;
+            display: flex;
+            justify-content: center;
+            flex-shrink: 0;
+            background: linear-gradient(to top, #fafbfc 0%, #ffffff 100%);
+          }
+          
+          .notifications-modal__see-all {
+            background: none;
+            border: none;
+            color: #0071ce;
+            font-family: "Roboto-Bold", sans-serif;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            padding: 8px 20px;
+            border-radius: 8px;
+            transition: all 0.15s ease;
+          }
+          
+          .notifications-modal__see-all:hover {
+            background: #e8f4ff;
+            color: #005fa3;
+            transform: translateY(-1px);
+          }
+          
+          /* ==========================================================================
+             FORMULAIRES CONTENT
+             ========================================================================== */
+          
+          .formulaires-content {
+            background: #ffffff;
+            padding: 30px 16px;
+            display: none; /* Masqué par défaut */
+            flex-direction: column;
+            gap: 20px;
+            align-items: flex-start;
+            justify-content: flex-start;
+            position: sticky; /* FIXE - ne scroll pas avec le contenu */
+            top: 0;
+            height: 100vh;
+            overflow-y: hidden; /* Pas de scroll sur le conteneur */
+            width: 270px;
+            min-width: 220px;
+            max-width: 297px;
+            flex-shrink: 0; /* Ne rétrécit pas */
+            z-index: 100; /* Au-dessus du main */
+          }
+          
+          .formulaires-header {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: space-between;
+            align-self: stretch;
+          }
+          
+          .formulaires-title-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+          }
+          
+          .formulaires-icon {
+            width: 32px;
+            height: 32px;
+          }
+          
+          .formulaires-title {
+            color: #1a428a;
+            font-family: "Montserrat", sans-serif;
+            font-size: 28px;
+            font-weight: 700;
+            font-style: normal;
+            margin: 0;
+          }
+          
+          .formulaires-back {
+            background: transparent;
+            border: none;
+            padding: 8px;
+            cursor: pointer;
+            border-radius: 8px;
+            transition: background 0.2s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+          }
+          
+          .formulaires-back:hover {
+            background: #f8f9fa;
+          }
+          
+          .formulaires-back img {
+            width: 20px;
+            height: 20px;
+          }
+          
+          .formulaires-search {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 12px 16px;
+            align-self: stretch;
+          }
+          
+          .search-icon {
+            width: 20px;
+            height: 20px;
+            opacity: 0.5;
+          }
+          
+          .formulaires-search-input {
+            flex: 1;
+            border: none;
+            background: transparent;
+            font-family: "Roboto-Regular", sans-serif;
+            font-size: 14px;
+            color: #212529;
+            outline: none;
+          }
+          
+          .formulaires-search-input::placeholder {
+            color: #6c757d;
+          }
+          
+          .formulaires-nav {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            align-self: stretch;
+            overflow-y: auto; /* Le scroll uniquement sur la nav si nécessaire */
+            flex: 1;
+          }
+          
+          .form-category {
+            border: none;
+          }
+          
+          .form-category-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px 16px;
+            cursor: pointer;
+            list-style: none;
+            border-radius: 8px;
+            transition: background 0.2s ease;
+            position: relative;
+          }
+          
+          .form-category-header::-webkit-details-marker {
+            display: none;
+          }
+          
+          .form-category-header::after {
+            content: '''';
+            position: absolute;
+            right: 16px;
+            width: 9px;
+            height: 5px;
+            //background-image: url(''/DisplayObjects/mobile/assets/home/'');
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center;
+            transition: transform 0.3s ease;
+          }
+          
+          .form-category[open] .form-category-header::after {
+            transform: rotate(180deg);
+          }
+          
+          .form-category-header:hover {
+            background: #f8f9fa;
+          }
+          
+          .form-category-header img {
+            width: 20px;
+            height: 20px;
+          }
+          
+          .form-category-header span {
+            color: #212529;
+            font-family: "Roboto-Medium", sans-serif;
+            font-size: 14px;
+            font-weight: 500;
+            flex: 1;
+          }
+          
+          .form-category-items {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            padding: 4px 0 8px 48px;
+          }
+          
+          .form-item {
+            padding: 8px 16px;
+            color: #495057;
+            font-family: "Roboto-Regular", sans-serif;
+            font-size: 14px;
+            text-decoration: none;
+            border-radius: 6px;
+            transition: background 0.2s ease;
+            position: relative;
+          }
+          
+          .form-item:hover {
+            background: #f8f9fa;
+            color: #212529;
+          }
+          
+          .form-item--active {
+            background: #e6e9ec;
+            color: #212529;
+            font-weight: 500;
+          }
+          
+          .form-item--active::after {
+            content: '''';
+            position: absolute;
+            right: 16px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 6px;
+            height: 6px;
+            background: #0071ce;
+            border-radius: 50%;
+          }
+          
+          /* ==========================================================================
+             MAIN CONTENT
+             ========================================================================== */
+          
+          .main-content {
+            background: #ffffff;
+            padding: 32px 24px 24px 32px; /* Plus d''espace en haut et à gauche */
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            align-items: flex-start;
+            justify-content: flex-start;
+            position: relative;
+            overflow-y: auto;
+            flex: 1;
+          }
+          
+          .page-header {
+            display: flex;
+            flex-direction: column;
+            gap: 28px; /* Plus d''espace entre le titre et les filtres */
+            align-items: flex-start;
+            justify-content: flex-start;
+            align-self: stretch;
+            margin-bottom: 8px; /* Espace supplémentaire sous le header */
+          }
+          
+          .page-header-top {
+            display: flex;
+            flex-direction: row;
+            gap: 16px;
+            align-items: center;
+            align-self: stretch;
+          }
+          
+          .page-logo {
+            width: 40px;
+            height: 40px;
+            flex-shrink: 0;
+          }
+          
+          .page-title {
+            color: #1a428a;
+            text-align: left;
+            font-family: "Montserrat", sans-serif;
+            font-size: 32px;
+            font-weight: 700;
+            font-style: normal;
+            position: relative;
+            flex: 1;
+            line-height: 1.3; /* Meilleure lisibilité */
+          }
+          
+          .filter-tabs {
+            display: flex;
+            flex-direction: row;
+            gap: 8px;
+            align-items: center;
+            justify-content: flex-start;
+            flex-wrap: wrap;
+            flex-shrink: 0;
+            position: relative;
+          }
+          
+          .filter-tab {
+            border-radius: 6px;
+            padding: 4px 8px 4px 8px;
+            display: flex;
+            flex-direction: row;
+            gap: 4px;
+            align-items: center;
+            justify-content: flex-start;
+            flex-shrink: 0;
+            transition: all 0.2s ease;
+          }
+          
+          .filter-tab:hover {
+            background-color: #f8f9fa;
+          }
+          
+          .filter-tab--active {
+            background: #1a428a;
+          }
+          
+          .filter-tab--active span {
+            color: #ffffff;
+          }
+          
+          .filter-tab img {
+            width: 16px;
+            height: 16px;
+            position: relative;
+            overflow: visible;
+          }
+          
+          /* ==========================================================================
+             APPLICATIONS GRID
+             ========================================================================== */
+          
+          .applications-grid {
+            display: flex;
+            flex-direction: row;
+            gap: 24px;
+            align-items: flex-start;
+            justify-content: flex-start;
+            flex-wrap: wrap;
+            align-content: flex-start;
+            align-self: stretch;
+            flex-shrink: 0;
+            position: relative;
+          }
+          
+          /* ==========================================================================
+             APPLICATION CARD
+             ========================================================================== */
+          
+          .app-card {
+            background: #f8f9fa;
+            border-radius: 18px;
+            border-style: solid;
+            border-color: #cdd3d9;
+            border-width: 1px;
+            padding: 18px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            align-items: flex-start;
+            justify-content: flex-start;
+            /* Largeurs flexibles : s''adapte entre 280px et 400px */
+            min-width: 280px;
+            max-width: 400px;
+            height: 320px;
+            min-height: 320px;
+            position: relative;
+            flex: 1 0 320px; /* flex-grow: 1, flex-shrink: 0, flex-basis: 320px */
+          }
+          
+          
+          .app-card__header {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            align-items: flex-end;
+            justify-content: flex-start;
+            align-self: stretch;
+            flex-shrink: 0;
+            position: relative;
+            height: 95px;
+            min-height: 95px;
+          }
+          
+          .app-card__title-section {
+            display: flex;
+            flex-direction: row;
+            align-items: flex-start;
+            justify-content: space-between;
+            align-self: stretch;
+            flex-shrink: 0;
+            position: relative;
+            padding-right: 4px; /* Empêche le bouton de déborder */
+          }
+          
+          .app-card__title-content {
+            display: flex;
+            flex-direction: row;
+            gap: 16px;
+            align-items: flex-start;
+            justify-content: flex-start;
+            flex-shrink: 0;
+            position: relative;
+          }
+          
+          .app-icon {
+            flex-shrink: 0;
+            width: 44px;
+            height: 44px;
+            position: relative;
+            overflow: hidden;
+            aspect-ratio: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+          }
+          
+          .app-icon--primary {
+            background: #dbe7ff;
+            border-radius: 6px;
+          }
+          
+          .app-icon--secondary {
+            background: #008088;
+            border-radius: 6px;
+          }
+          
+          .app-icon--empty {
+            background: #1a428a;
+            border-radius: 6px;
+          }
+          
+          .app-icon img {
+            height: auto;
+            position: absolute;
+          }
+          
+          /* Application Icon Positioning - NOUVEAUX NOMS */
+          .app-icon img[src="app-icon-oburo.svg"] {
+            left: 13px;
+            top: 9px;
+            aspect-ratio: 16.69/25;
+            width: 19px;
+          }
+          
+          .app-icon img[src="app-icon-secursafe.svg"] {
+            left: 9px;
+            top: 9px;
+            aspect-ratio: 22.24/25;
+            width: 26px;
+          }
+          
+          /* HeureSup specific icon parts */
+          .app-icon__part1 {
+            background: #1a428a;
+            border-radius: 4px;
+            width: 20px;
+            height: 23px;
+            position: absolute;
+            left: 12px;
+            top: 11px;
+          }
+          
+          .app-icon__part2 {
+            width: 13px;
+            height: 13px;
+            position: absolute;
+            left: 16px;
+            top: 16px;
+            overflow: visible;
+            z-index: 2;
+          }
+          
+          .app-icon__part3,
+          .app-icon__part4 {
+            background: #1a428a;
+            border-radius: 1px;
+            width: 12px;
+            height: 2px;
+            position: absolute;
+            left: 16px;
+          }
+          
+          .app-icon__part3 {
+            top: 9px;
+          }
+          
+          .app-icon__part4 {
+            top: 35px;
+          }
+          
+          .app-info {
+            display: flex;
+            flex-direction: column;
+            gap: 0px;
+            align-items: flex-start;
+            justify-content: flex-start;
+            flex-shrink: 0;
+            position: relative;
+          }
+          
+          .app-info--long {
+            flex: 1;
+          }
+          
+          .app-info__name {
+            color: #212529;
+            text-align: left;
+            font-family: "Roboto-Bold", sans-serif;
+            font-size: 20px;
+            font-weight: 700;
+            position: relative;
+            max-width: 180px;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+            hyphens: auto;
+            line-height: 1.2;
+          }
+          
+          .app-info__version {
+            color: #495057;
+            text-align: left;
+            font-family: "Roboto-Regular", sans-serif;
+            font-size: 14px;
+            font-weight: 400;
+            position: relative;
+            align-self: stretch;
+          }
+          
+          .app-card__favorite {
+            flex-shrink: 0;
+            position: relative;
+            background: transparent;
+            border-radius: 100px;
+            border: 2px solid #6c757d;
+            padding: 4px;
+            display: flex;
+            flex-direction: row;
+            gap: 10px;
+            align-items: center;
+            justify-content: center;
+            width: 24px;
+            height: 24px;
+            min-width: 24px;
+            min-height: 24px;
+            transition: all 0.2s ease;
+          }
+          
+          .app-card__favorite:hover {
+            transform: scale(1.1);
+            border-color: #0071ce;
+          }
+          
+          .icon-selector3 {
+            padding: 1px;
+            display: flex;
+            flex-direction: row;
+            gap: 10px;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            width: 16px;
+            height: 16px;
+            position: relative;
+          }
+          
+          .app-card__favorite img {
+            width: 14px;
+            height: 14px;
+            flex-shrink: 0;
+            position: relative;
+          }
+          
+          .app-card__favorite--active {
+            background-color: #0071ce;
+            border: 2px solid #0071ce;
+          }
+          
+          .app-card__badge {
+            background: #fff4d2;
+            border-radius: 4px;
+            padding: 4px 8px 4px 8px;
+            display: flex;
+            flex-direction: row;
+            gap: 4px;
+            align-items: center;
+            justify-content: flex-start;
+            flex-shrink: 0;
+            position: relative;
+            height: 24px;
+          }
+          
+          .app-card__badge img {
+            width: 14px;
+            height: 14px;
+            flex-shrink: 0;
+            position: relative;
+          }
+          
+          .app-card__badge--new {
+            background: #fff4d2;
+          }
+          
+          .app-card__badge--new span {
+            color: #402e01;
+          }
+          
+          .app-card__badge--update {
+            background: #dbe7ff;
+          }
+          
+          .app-card__badge--update span {
+            color: #1d458c;
+          }
+          
+          .app-card__badge--beta {
+            background: #f1cbf4;
+          }
+          
+          .app-card__badge--beta span {
+            color: #8b194d;
+          }
+          
+          .app-card__badge span {
+            text-align: left;
+            font-family: "Roboto-Regular", sans-serif;
+            font-size: 12px;
+            font-weight: 400;
+            position: relative;
+          }
+          
+          .app-card__description {
+            color: #000000;
+            text-align: left;
+            font-family: "Roboto-Regular", sans-serif;
+            font-size: 15px;
+            font-weight: 400;
+            position: relative;
+            align-self: stretch;
+            height: 48px;
+            overflow: hidden;
+            line-height: 1.6;
+          }
+          
+          .app-card__tags {
+            display: flex;
+            flex-direction: row;
+            gap: 6px;
+            row-gap: 6px;
+            align-items: flex-start;
+            justify-content: flex-start;
+            flex-wrap: wrap;
+            align-content: flex-start;
+            align-self: stretch;
+            flex-shrink: 0;
+            position: relative;
+            height: 60px;
+            overflow: hidden;
+          }
+          
+          .tag {
+            border-radius: 4px;
+            padding: 4px 8px 4px 8px;
+            display: flex;
+            flex-direction: row;
+            gap: 4px;
+            align-items: center;
+            justify-content: flex-start;
+            flex-shrink: 0;
+            position: relative;
+            height: 24px;
+            font-size: 12px;
+          }
+          
+          .tag--yellow {
+            background: #ffe38a;
+          }
+          
+          .tag--grey {
+            background: #e6e9ec;
+          }
+          
+          .tag--blue {
+            background: #dbe7ff;
+          }
+          
+          .tag--green {
+            background: #b8f9bd;
+          }
+          
+          .tag--cyan {
+            background: #affbff;
+          }
+          
+          .tag--rose {
+            background: #f8c5c2;
+          }
+          
+          .tag--orange {
+            background: #ffd5b7;
+          }
+          
+          .tag--red {
+            background: #ffd3d6;
+          }
+          
+          .tag span {
+            color: #212529;
+            text-align: left;
+            font-family: "Roboto-Regular", sans-serif;
+            font-size: 12px;
+            font-weight: 400;
+            position: relative;
+          }
+          
+          .tag img {
+            width: 14px;
+            height: 14px;
+            flex-shrink: 0;
+            position: relative;
+          }
+          
+          .app-card__btn {
+            border-radius: 14px;
+            padding: 2px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            align-items: flex-start;
+            justify-content: flex-start;
+            align-self: stretch;
+            flex-shrink: 0;
+            position: relative;
+            margin-top: auto;
+          }
+          
+          .app-card__btn-inner {
+            background: #1a428a;
+            border-radius: 12px;
+            padding: 8px 16px;
+            display: flex;
+            flex-direction: row;
+            gap: 4px;
+            align-items: center;
+            justify-content: center;
+            align-self: stretch;
+            flex-shrink: 0;
+            position: relative;
+          }
+          
+          .app-card__btn img {
+            width: 14px;
+            height: 14px;
+            flex-shrink: 0;
+          }
+          
+          .app-card__btn-inner span {
+            color: #ffffff;
+            text-align: center;
+            font-family: "Roboto-Regular", sans-serif;
+            font-size: 14px;
+            font-weight: 400;
+            position: relative;
+          }
+          
+          .app-card__btn:hover {
+            opacity: 0.9;
+            transform: translateY(-1px);
+          }
+          
+          /* ==========================================================================
+             FAVORITES SIDEBAR
+             ========================================================================== */
+          
+          .favorites-toggle {
+            display: none !important;
+            visibility: hidden !important;
+            position: absolute !important;
+            opacity: 0 !important;
+            width: 0 !important;
+            height: 0 !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            clip: rect(0, 0, 0, 0) !important;
+          }
+          
+          .favorites-sidebar {
+            background: #ffffff;
+            border-style: solid;
+            border-color: #e6e9ec;
+            border-width: 0px 0px 0px 1px;
+            padding: 24px 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+            align-items: flex-start;
+            justify-content: flex-start;
+            flex-shrink: 0;
+            position: fixed; /* FIXE - ne scroll pas avec le contenu */
+            right: 0;
+            top: 0;
+            height: 100vh;
+            width: 240px;
+            min-width: 240px;
+            transition: width 0.3s ease, min-width 0.3s ease, padding 0.3s ease, opacity 0.3s ease, visibility 0.3s ease;
+            overflow-y: auto; /* Scroll si nécessaire */
+            overflow-x: hidden; /* Pas de scroll horizontal */
+            z-index: 500; /* Au-dessus du contenu principal, sous les modales */
+            opacity: 1;
+            visibility: visible;
+          }
+          
+          /* Quand le toggle est décoché (fermé) - Support pour toggle dans body */
+          #favorites-toggle:not(:checked) ~ .app-container {
+            padding-right: 60px; /* Espace réduit quand fermé - les cards prennent toute la place */
+          }
+          
+          #favorites-toggle:not(:checked) ~ .app-container .favorites-sidebar {
+            width: 60px;
+            min-width: 60px;
+            padding: 24px 8px;
+            overflow-y: hidden; /* Pas de scroll quand fermée */
+          }
+          
+          #favorites-toggle:not(:checked) ~ .app-container .favorites-sidebar .favorites-title,
+          #favorites-toggle:not(:checked) ~ .app-container .favorites-sidebar .favorites-check,
+          #favorites-toggle:not(:checked) ~ .app-container .favorites-sidebar .favorites-list {
+            display: none;
+          }
+          
+          #favorites-toggle:not(:checked) ~ .app-container .favorites-sidebar .favorites-header > img:first-child {
+            transform: rotate(180deg);
+          }
+          
+          #favorites-toggle:not(:checked) ~ .app-container .favorites-sidebar .favorites-header {
+            justify-content: center;
+            margin: -8px 0;
+            padding: 8px 0;
+          }
+          
+          /* Quand le toggle est coché (ouvert) - Support pour toggle dans body */
+          #favorites-toggle:checked ~ .app-container {
+            padding-right: 240px;
+          }
+          
+          #favorites-toggle:checked ~ .app-container .favorites-sidebar {
+            width: 240px;
+            min-width: 240px;
+            padding: 24px 16px;
+          }
+          
+          #favorites-toggle:checked ~ .app-container .favorites-sidebar .favorites-title,
+          #favorites-toggle:checked ~ .app-container .favorites-sidebar .favorites-check,
+          #favorites-toggle:checked ~ .app-container .favorites-sidebar .favorites-list {
+            display: flex !important;
+          }
+          
+          /* Support pour toggle dans layout-wrapper aussi (pour compatibilité) */
+          .layout-wrapper .favorites-toggle:not(:checked) ~ .app-container {
+            padding-right: 60px; /* Espace réduit quand fermé - les cards prennent toute la place */
+          }
+          
+          .layout-wrapper .favorites-toggle:not(:checked) ~ .app-container .favorites-sidebar {
+            width: 60px;
+            min-width: 60px;
+            padding: 24px 8px;
+            overflow-y: hidden; /* Pas de scroll quand fermée */
+          }
+          
+          .layout-wrapper .favorites-toggle:not(:checked) ~ .app-container .favorites-sidebar .favorites-title,
+          .layout-wrapper .favorites-toggle:not(:checked) ~ .app-container .favorites-sidebar .favorites-check,
+          .layout-wrapper .favorites-toggle:not(:checked) ~ .app-container .favorites-sidebar .favorites-list {
+            display: none;
+          }
+          
+          .favorites-header-wrapper {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: space-between;
+            align-self: stretch;
+            gap: 12px;
+          }
+          
+          .favorites-header {
+            padding: 8px;
+            display: flex;
+            flex-direction: row;
+            gap: 12px;
+            align-items: center;
+            justify-content: flex-start;
+            flex: 1;
+            flex-shrink: 0;
+            position: relative;
+            cursor: pointer;
+            transition: background 0.2s ease;
+            border-radius: 8px;
+            margin: -8px 0 -8px -8px;
+          }
+          
+          .favorites-header:hover {
+            background: #f8f9fa;
+          }
+          
+          .favorites-header > img:first-child {
+            width: 20px;
+            height: 20px;
+            flex-shrink: 0;
+            position: relative;
+            transition: transform 0.3s ease;
+          }
+          
+          .layout-wrapper .favorites-toggle:not(:checked) ~ .app-container .favorites-sidebar .favorites-header > img:first-child {
+            transform: rotate(180deg);
+          }
+          
+          /* Centrer l''icône toggle quand la sidebar est fermée */
+          .layout-wrapper .favorites-toggle:not(:checked) ~ .app-container .favorites-sidebar .favorites-header {
+            justify-content: center;
+            margin: -8px 0;
+            padding: 8px 0;
+          }
+          
+          .favorites-title {
+            color: #1a428a;
+            font-family: "Montserrat", sans-serif;
+            font-size: 18px;
+            font-weight: 700;
+            font-style: normal;
+            flex: 1;
+          }
+          
+          .favorites-check {
+            background: #0071ce;
+            border-radius: 50%;
+            width: 28px;
+            height: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 6px;
+            flex-shrink: 0;
+          }
+          
+          .favorites-check img {
+            width: 16px;
+            height: 16px;
+          }
+          
+          .favorites-list {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            align-items: flex-start;
+            justify-content: flex-start;
+            flex-shrink: 0;
+            align-self: stretch;
+            position: relative;
+            overflow-y: auto; /* Scroll automatique si la liste est longue */
+            flex: 1; /* Prend l''espace disponible */
+          }
+          
+          .favorite-item {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: flex-start;
+            gap: 12px;
+            align-self: stretch;
+            flex-shrink: 0;
+            position: relative;
+            padding: 8px 0;
+            border-bottom: 1px solid #f8f9fa;
+          }
+          
+          .favorite-item:last-child {
+            border-bottom: none;
+          }
+          
+          .favorite-item__icon {
+            flex-shrink: 0;
+          }
+          
+          .favorite-item__info {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+            flex: 1;
+          }
+          
+          .favorite-item__name {
+            color: #212529;
+            font-family: "Roboto-Bold", sans-serif;
+            font-size: 14px;
+            font-weight: 700;
+            margin: 0;
+          }
+          
+          .favorite-item__version {
+            color: #6c757d;
+            font-family: "Roboto-Regular", sans-serif;
+            font-size: 12px;
+            font-weight: 400;
+          }
+          
+          .favorite-item__menu {
+            background: transparent;
+            border: none;
+            padding: 4px 8px;
+            cursor: pointer;
+            flex-shrink: 0;
+          }
+          
+          .favorite-item__menu span {
+            color: #6c757d;
+            font-size: 20px;
+            font-weight: bold;
+            line-height: 1;
+          }
+          
+          .favorite-item__menu:hover {
+            background: #f8f9fa;
+            border-radius: 4px;
+          }
+          
+          /* Favorite sidebar icon positioning - NOUVEAUX NOMS */
+          .favorite-item .app-icon img[src="app-icon-oburo.svg"] {
+            left: 12px;
+            top: 8px;
+            aspect-ratio: 16.69/25;
+            width: 19px;
+          }
+          
+          .favorite-item .app-icon img[src="app-icon-secursafe-favoris.svg"] {
+            left: 9px;
+            top: 8px;
+            aspect-ratio: 22.24/25;
+            width: 26px;
+          }
+          
+          .favorite-item .app-icon img[src="app-icon-heuresup-part.svg"] {
+            left: 14.72px;
+            top: 14.76px;
+            width: 11.49px;
+            height: 11.73px;
+            z-index: 2;
+          }
+          
+          .favorite-item .app-icon__rect1 {
+            background: #1a428a;
+            border-radius: 4px;
+            width: 17.91px;
+            height: 20.27px;
+            position: absolute;
+            left: 11px;
+            top: 10.36px;
+          }
+          
+          .favorite-item .app-icon__rect2,
+          .favorite-item .app-icon__rect3 {
+            background: #1a428a;
+            border-radius: 1px;
+            width: 10.47px;
+            height: 1.69px;
+            position: absolute;
+            left: 14.72px;
+          }
+          
+          .favorite-item .app-icon__rect2 {
+            top: 8px;
+          }
+          
+          .favorite-item .app-icon__rect3 {
+            top: 31.31px;
+          }
+          
+          .favorite-item .app-icon__vector {
+            width: 100%;
+            height: 100%;
+            position: absolute;
+          }
+          
+          .favorite-item .app-icon__clip {
+            position: absolute;
+            left: 0px;
+            top: 0px;
+            overflow: visible;
+          }
+          
+          /* ==========================================================================
+             FOOTER
+             ========================================================================== */
+          
+          .footer {
+            background: #1a428a;
+            padding: 24px 32px 24px 32px;
+            display: flex;
+            flex-direction: row;
+            row-gap: 24px;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            align-content: center;
+            align-self: stretch;
+            flex-shrink: 0;
+            position: relative;
+            overflow: hidden;
+          }
+          
+          .footer__logo {
+            flex-shrink: 0;
+            width: 113px;
+            height: 21.08px;
+            position: relative;
+            overflow: hidden;
+            aspect-ratio: 113/21.08;
+          }
+          
+          .footer__logo > img:first-child {
+            height: auto;
+            position: absolute;
+            left: 0px;
+            top: 0px;
+            overflow: visible;
+          }
+          
+          .footer__vector {
+            position: absolute;
+          }
+          
+          .footer__vector:nth-of-type(2) {
+            width: 14.56%;
+            height: 99.17%;
+            right: 61.06%;
+            left: 24.39%;
+            bottom: 0.1%;
+            top: 0.74%;
+            overflow: visible;
+          }
+          
+          .footer__vector:nth-of-type(3) {
+            width: 7.75%;
+            height: 66.9%;
+            right: 49.57%;
+            left: 42.68%;
+            bottom: 1.4%;
+            top: 31.7%;
+            overflow: visible;
+          }
+          
+          .footer__vector:nth-of-type(4) {
+            width: 9.54%;
+            height: 68.29%;
+            right: 38.19%;
+            left: 52.27%;
+            bottom: 0%;
+            top: 31.71%;
+            overflow: visible;
+          }
+          
+          .footer__vector:nth-of-type(5) {
+            width: 9.54%;
+            height: 68.29%;
+            right: 26.44%;
+            left: 64.02%;
+            bottom: 0%;
+            top: 31.71%;
+            overflow: visible;
+          }
+          
+          .footer__vector:nth-of-type(6) {
+            width: 12.93%;
+            height: 68.29%;
+            right: 11.33%;
+            left: 75.74%;
+            bottom: 0%;
+            top: 31.71%;
+            overflow: visible;
+          }
+          
+          .footer__vector:nth-of-type(7) {
+            width: 8.8%;
+            height: 97.98%;
+            right: 0%;
+            left: 91.2%;
+            bottom: 1.4%;
+            top: 0.63%;
+            overflow: visible;
+          }
+          
+          .footer__nav {
+            display: flex;
+            flex-direction: row;
+            gap: 80px;
+            row-gap: 24px;
+            align-items: center;
+            justify-content: flex-start;
+            flex-wrap: wrap;
+            align-content: center;
+            flex: 1;
+            min-width: 220px;
+            max-width: 540px;
+            position: relative;
+          }
+          
+          .footer__link {
+            color: #ffffff;
+            text-align: left;
+            font-family: "Roboto-Medium", sans-serif;
+            font-size: 16px;
+            font-weight: 500;
+            text-decoration: underline;
+            position: relative;
+            flex: 1;
+            padding: 8px 12px 8px 12px;
+            display: inline-flex;
+            justify-content: center;
+            min-width: 66px;
+          }
+          
+          .footer__link:hover {
+            opacity: 0.8;
+          }
+          
+          .footer__copyright {
+            color: #ffffff;
+            text-align: right;
+            font-family: "Roboto-Bold", sans-serif;
+            font-size: 14px;
+            font-weight: 700;
+            position: relative;
+            flex: 1;
+            min-width: 220px;
+            max-width: 377px;
+          }
+          
+          /* ==========================================================================
+             RESPONSIVE - MOBILE FIRST
+             ========================================================================== */
+          
+          /* Les cards s''adaptent automatiquement grâce à flex: 1 0 320px 
+             Pas besoin de media queries pour les grands écrans */
+          
+          /* Tablettes moyennes (< 1200px) */
+          @media (max-width: 1200px) {
+            /* Sidebar favoris fermée par défaut sur tablettes */
+            .favorites-sidebar {
+              width: 60px;
+              min-width: 60px;
+              padding: 24px 8px;
+            }
+            
+            .app-container {
+              padding-right: 60px;
+            }
+            
+            /* Cacher les éléments par défaut sur tablettes */
+            .favorites-title,
+            .favorites-check,
+            .favorites-list {
+              display: none;
+            }
+            
+            /* MAIS si la sidebar est ouverte (checked), afficher le contenu */
+            .layout-wrapper .favorites-toggle:checked ~ .app-container {
+              padding-right: 240px;
+            }
+            
+            .layout-wrapper .favorites-toggle:checked ~ .app-container .favorites-sidebar {
+              width: 240px;
+              min-width: 240px;
+              padding: 24px 16px;
+            }
+            
+            .layout-wrapper .favorites-toggle:checked ~ .app-container .favorites-sidebar .favorites-title,
+            .layout-wrapper .favorites-toggle:checked ~ .app-container .favorites-sidebar .favorites-check,
+            .layout-wrapper .favorites-toggle:checked ~ .app-container .favorites-sidebar .favorites-list {
+              display: flex !important; /* Important pour override le display:none */
+            }
+            
+            /* Les cards gardent leur comportement flex adaptatif */
+          }
+          
+          /* Tablettes (< 992px) */
+          @media (max-width: 992px) {
+            .page-title {
+              font-size: 24px;
+            }
+            
+            .app-card {
+              flex-basis: 350px; /* Base plus large sur tablettes */
+              height: 300px;
+              min-height: 300px;
+            }
+            
+            .formulaires-content {
+              width: 200px;
+              min-width: 200px;
+              max-width: 200px;
+              padding: 20px 12px;
+            }
+          }
+          
+          /* Mobile paysage (< 768px) */
+          @media (max-width: 768px) {
+            .sidebar {
+              width: 56px;
+              min-width: 56px;
+              padding: 12px 8px;
+            }
+            
+            .sidebar__logo {
+              margin-bottom: 32px;
+            }
+            
+            .sidebar__logo img {
+              width: 24px;
+              height: 24px;
+            }
+            
+            .nav-item img {
+              width: 20px;
+              height: 20px;
+            }
+            
+            .page-title {
+              font-size: 20px;
+            }
+            
+            .filter-tabs {
+              gap: 6px;
+            }
+            
+            .filter-tab {
+              padding: 3px 6px;
+              font-size: 12px;
+            }
+            
+            .filter-tab img {
+              width: 14px;
+              height: 14px;
+            }
+            
+            .app-card {
+              width: 100%;
+              max-width: 100%;
+              height: auto;
+              min-height: 280px;
+            }
+            
+            .applications-grid {
+              flex-direction: column;
+              gap: 16px;
+            }
+            
+            .formulaires-content {
+              width: 180px;
+              min-width: 180px;
+              max-width: 180px;
+            }
+            
+            .footer {
+              flex-direction: column;
+              align-items: flex-start;
+              padding: 16px 24px;
+              gap: 16px;
+            }
+            
+            .footer__nav {
+              flex-direction: column;
+              gap: 12px;
+              max-width: 100%;
+            }
+            
+            .footer__copyright {
+              text-align: left;
+              max-width: 100%;
+            }
+          }
+          
+          /* Mobile portrait (< 576px) */
+          @media (max-width: 576px) {
+            /* Body et layout mobile */
+            body {
+              padding-bottom: 64px; /* Espace pour navbar fixe en bas */
+            }
+            
+            /* App container sans padding-right sur mobile */
+            .app-container {
+              padding-right: 0 !important;
+              flex-direction: column;
+              min-height: auto;
+            }
+            
+            /* Sidebar en bottom navbar */
+            .sidebar {
+              position: fixed;
+              bottom: 0;
+              left: 0;
+              right: 0;
+              width: 100%;
+              min-width: 100%;
+              height: 64px;
+              min-height: 64px;
+              padding: 8px 16px;
+              z-index: 1000;
+              background: #ffffff;
+              border-top: 1px solid #e6e9ec;
+              border-left: none;
+              box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.05);
+            }
+            
+            .sidebar__inner {
+              flex-direction: row;
+              justify-content: space-around;
+              align-items: center;
+              width: 100%;
+              height: auto;
+              max-height: none;
+              position: static;
+            }
+            
+            .sidebar__logo {
+              display: none;
+            }
+            
+            .sidebar__nav {
+              flex-direction: row;
+              gap: 12px;
+              width: auto;
+            }
+            
+            .sidebar__actions {
+              flex-direction: row;
+              gap: 12px;
+              width: auto;
+              margin-top: 0;
+            }
+            
+            /* Nav items plus visibles sur mobile */
+            .nav-item {
+              width: 48px;
+              height: 48px;
+              padding: 12px;
+            }
+            
+            .nav-item img {
+              width: 24px;
+              height: 24px;
+            }
+            
+            /* Modales en plein écran sur mobile */
+            .chatbot-modal,
+            .notifications-modal {
+              left: 0;
+              right: 0;
+              bottom: 64px; /* Au-dessus de la navbar */
+              top: 0;
+              width: 100%;
+              max-width: 100%;
+              max-height: calc(100vh - 64px);
+              border-radius: 0;
+              transform-origin: bottom center;
+            }
+            
+            .chatbot-toggle:checked ~ .app-container .chatbot-modal,
+            .notifications-toggle:checked ~ .app-container .notifications-modal {
+              transform: translateY(0);
+            }
+            
+            /* Main content */
+            .main-content {
+              padding: 16px;
+              padding-bottom: 88px;  /* Plus d''espace pour navbar fixe */
+              width: 100%;
+              max-width: 100%;
+            }
+            
+            .page-title {
+              font-size: 18px;
+            }
+            
+            /* Grille en colonne sur mobile */
+            .applications-grid {
+              display: flex;
+              flex-direction: column;
+              gap: 16px;
+            }
+            
+            .app-card {
+              width: 100%;
+              max-width: 100%;
+              padding: 16px;
+              gap: 12px;
+              flex: none;
+            }
+            
+            .app-card__header {
+              height: auto;
+              min-height: auto;
+            }
+            
+            .app-card__description {
+              height: auto;
+              font-size: 14px;
+            }
+            
+            .app-card__tags {
+              height: auto;
+            }
+            
+            .app-icon {
+              width: 36px;
+              height: 36px;
+            }
+            
+            .app-info__name {
+              font-size: 18px;
+              max-width: 100%;
+            }
+            
+            .formulaires-content {
+              width: 100%;
+              min-width: 100%;
+              max-width: 100%;
+              padding: 16px;
+            }
+            
+            .formulaires-title {
+              font-size: 22px;
+            }
+            
+            .favorites-sidebar {
+              display: none !important;
+            }
+            
+            .footer {
+              padding-bottom: 88px;  /* Espace pour navbar fixe */
+              padding-left: 16px;
+              padding-right: 16px;
+            }
+            
+            /* Page header ajustements mobile */
+            .page-header {
+              gap: 20px;
+            }
+            
+            .filter-tabs {
+              overflow-x: auto;
+              -webkit-overflow-scrolling: touch;
+            }
+          }
+          
+          /* Très petits mobiles (< 375px) */
+          @media (max-width: 375px) {
+            .page-title {
+              font-size: 16px;
+            }
+            
+            .app-info__name {
+              font-size: 16px;
+            }
+            
+            .filter-tabs {
+              gap: 4px;
+            }
+            
+            .filter-tab span {
+              display: none;
+            }
+            
+            .filter-tab {
+              padding: 6px;
+            }
+          }
+          '

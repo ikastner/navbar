@@ -1,10 +1,12 @@
-↑convertigo: 8.0.0.m006
+↑convertigo: 8.4.0.m006
 ↓EspaceUnifie_SIRH [core.Project]: 
   comment: Convertigo NGX builder Project
   contextTimeout: 59
   corsOrigin: =Origin
   httpSessionTimeout: 60
   ↓void [connectors.SqlConnector]: 🗏 connectors/void.yaml
+  ↓FRM_DemandeBadge_SIRH [references.ProjectSchemaReference]: 
+    projectName: FRM_DemandeBadge_SIRH=/Users/ik/ConvertigoWorkspace/SIRH/FRM_DemandeBadge_SIRH/.git:branch=main
   ↓Project_reference [references.ProjectSchemaReference]: 
     comment: ngx builder template
     projectName: mobilebuilder_tpl_8_3_0_ngx=https://github.com/convertigo/c8oprj-mobilebuilder-tpl/archive/mobilebuilder_tpl_8_3_0_ngx.zip

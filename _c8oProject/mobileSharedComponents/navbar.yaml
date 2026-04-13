@@ -1,0 +1,320 @@
+comment: Composant Navbar Sidebar pour Espace Unifié SIRH
+↓logoUrl [ngx.components.UICompVariable-1762523262320]: 
+  comment: URL du logo de la sidebar
+  value: '''./DisplayObjects/mobile/assets/logo-urssaf.svg'''
+↓navItems [ngx.components.UICompVariable-1762523262321]: 
+  comment: Array des items de navigation - Format [{id, icon, alt, badgeCount}]
+  value: |
+    '[
+          {"id": "home", "icon": "./DisplayObjects/mobile/assets/icons/home.svg", "alt": "Accueil"},
+          {"id": "apps", "icon": "./DisplayObjects/mobile/assets/icons/apps.svg", "alt": "Applications"},
+          {"id": "demandes", "icon": "./DisplayObjects/mobile/assets/icons/forms.svg", "alt": "Demandes", "badgeCount": 3},
+          {"id": "favoris", "icon": "./DisplayObjects/mobile/assets/icons/star.svg", "alt": "Favoris"}
+        ]'
+↓actionItems [ngx.components.UICompVariable-1762523262322]: 
+  comment: Array des items d actions - Format [{id, icon, alt, badgeCount, type}]
+  value: |
+    '[
+          {"id": "chatbot", "icon": "./DisplayObjects/mobile/assets/icons/chatbot.svg", "alt": "Chatbot"},
+          {"id": "notif", "icon": "./DisplayObjects/mobile/assets/icons/bell.svg", "alt": "Notifications", "badgeCount": 5},
+          {"id": "profile", "icon": "./DisplayObjects/mobile/assets/icons/user.svg", "alt": "Profil"}
+        ]'
+↓activeItemId [ngx.components.UICompVariable-1762523262323]: 
+  autoEmit: true
+  comment: ID de l item actuellement actif (two-way binding)
+  value: '''apps'''
+↓theme [ngx.components.UICompVariable-1762523262324]: 
+  comment: Theme de la navbar - light ou dark
+  value: '''light'''
+↓onNavItemClick [ngx.components.UICompEvent-1762523262325]: 
+  attrName: onNavItemClick
+  comment: Événement émis quand un item de navigation est cliqué - Retourne {item}
+↓onActionItemClick [ngx.components.UICompEvent-1762523262326]: 
+  attrName: onActionItemClick
+  comment: Événement émis quand un item d action est cliqué - Retourne {item}
+↓container [ngx.components.UIElement-1762523262327]: 
+  tagName: div
+  ↓Attr [ngx.components.UIAttribute-1762523262328]: 
+    attrName: class
+    attrValue: 
+      - xmlizable: 
+        - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+        - MobileSmartSourceType: plain:navbar-sidebar
+  ↓inner [ngx.components.UIElement-1762523262329]: 
+    tagName: div
+    ↓Attr [ngx.components.UIAttribute-1762523262330]: 
+      attrName: class
+      attrValue: 
+        - xmlizable: 
+          - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+          - MobileSmartSourceType: plain:navbar-sidebar__inner
+    ↓logoSection [ngx.components.UIElement-1762523262331]: 
+      tagName: div
+      ↓Attr [ngx.components.UIAttribute-1762523262332]: 
+        attrName: class
+        attrValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:navbar-sidebar__logo
+      ↓logoImg [ngx.components.UIElement-1762523262333]: 
+        selfClose: true
+        tagName: img
+        ↓Attr [ngx.components.UIAttribute-1762523262334]: 
+          attrName: '[src]'
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: script:this.logoUrl
+        ↓Attr1 [ngx.components.UIAttribute-1762523262335]: 
+          attrName: alt
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:Logo
+    ↓navSection [ngx.components.UIElement-1762523262336]: 
+      tagName: nav
+      ↓Attr [ngx.components.UIAttribute-1762523262337]: 
+        attrName: class
+        attrValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:navbar-sidebar__nav
+      ↓navItem [ngx.components.UIElement-1762523262338]: 
+        tagName: button
+        ↓AttrNgFor [ngx.components.UIAttribute-1762523262339]: 
+          attrName: '*ngFor'
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:let item of navItems
+        ↓Attr [ngx.components.UIAttribute-1762523262340]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:navbar-item
+        ↓navIcon [ngx.components.UIElement-1762523262341]: 
+          selfClose: true
+          tagName: img
+          ↓Attr [ngx.components.UIAttribute-1762523262342]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:navbar-item__icon
+          ↓Attr1 [ngx.components.UIAttribute-1762523262343]: 
+            attrName: '[src]'
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: script:item.icon
+          ↓Attr2 [ngx.components.UIAttribute-1762523262344]: 
+            attrName: '[alt]'
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: script:item.alt
+        ↓navBadge [ngx.components.UIElement-1762523262345]: 
+          tagName: span
+          ↓Attr [ngx.components.UIAttribute-1762523262346]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:navbar-item__badge
+          ↓Attr1 [ngx.components.UIAttribute-1762523262347]: 
+            attrName: '*ngIf'
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:item.badgeCount
+          ↓Text [ngx.components.UIText-1762523262348]: 
+            textValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: script:item.badgeCount
+    ↓actionsSection [ngx.components.UIElement-1762523262349]: 
+      tagName: div
+      ↓Attr [ngx.components.UIAttribute-1762523262350]: 
+        attrName: class
+        attrValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:navbar-sidebar__actions
+      ↓actionItem [ngx.components.UIElement-1762523262351]: 
+        tagName: button
+        ↓AttrNgFor [ngx.components.UIAttribute-1762523262352]: 
+          attrName: '*ngFor'
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:let action of actionItems
+        ↓Attr [ngx.components.UIAttribute-1762523262353]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:navbar-item
+        ↓actionIcon [ngx.components.UIElement-1762523262354]: 
+          selfClose: true
+          tagName: img
+          ↓Attr [ngx.components.UIAttribute-1762523262355]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:navbar-item__icon
+          ↓Attr1 [ngx.components.UIAttribute-1762523262356]: 
+            attrName: '[src]'
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: script:action.icon
+          ↓Attr2 [ngx.components.UIAttribute-1762523262357]: 
+            attrName: '[alt]'
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: script:action.alt
+        ↓actionBadge [ngx.components.UIElement-1762523262358]: 
+          tagName: span
+          ↓Attr [ngx.components.UIAttribute-1762523262359]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:navbar-item__badge
+          ↓Attr1 [ngx.components.UIAttribute-1762523262360]: 
+            attrName: '*ngIf'
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:action.badgeCount
+          ↓Text [ngx.components.UIText-1762523262361]: 
+            textValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: script:action.badgeCount
+↓Style [ngx.components.UIStyle-1762523262362]: 
+  styleContent: 
+    - xmlizable: 
+      - ↑classname: com.twinsoft.convertigo.beans.common.FormatedContent
+      - com.twinsoft.convertigo.beans.common.FormatedContent: 
+        →: |
+          '.navbar-sidebar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 80px;
+            height: 100vh;
+            background-color: #ffffff;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            z-index: 1000;
+            display: flex;
+            flex-direction: column;
+          }
+          
+          .navbar-sidebar__inner {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            padding: 16px 0;
+          }
+          
+          .navbar-sidebar__logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 60px;
+            padding: 0 16px;
+            margin-bottom: 24px;
+          }
+          
+          .navbar-sidebar__logo img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+          }
+          
+          .navbar-sidebar__nav {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            padding: 0 16px;
+          }
+          
+          .navbar-sidebar__actions {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            padding: 0 16px;
+            margin-top: auto;
+            padding-top: 24px;
+            border-top: 1px solid rgba(0, 0, 0, 0.08);
+          }
+          
+          .navbar-item {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 48px;
+            height: 48px;
+            border: none;
+            background-color: transparent;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+          }
+          
+          .navbar-item:hover {
+            background-color: #e6e9ec;
+          }
+          
+          .navbar-item--active {
+            background-color: #dbe7ff;
+          }
+          
+          .navbar-item--active::before {
+            content: "";
+            position: absolute;
+            left: -16px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 4px;
+            height: 32px;
+            background-color: #1a428a;
+            border-radius: 0 4px 4px 0;
+          }
+          
+          .navbar-item__icon {
+            width: 24px;
+            height: 24px;
+            object-fit: contain;
+          }
+          
+          .navbar-item__avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid rgba(0, 0, 0, 0.08);
+          }
+          
+          .navbar-item__badge {
+            position: absolute;
+            top: 8px;
+            right: 8px;
+            min-width: 18px;
+            height: 18px;
+            padding: 0 5px;
+            background-color: #d10310;
+            border-radius: 50%;
+            font-size: 10px;
+            font-weight: 600;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+          }'

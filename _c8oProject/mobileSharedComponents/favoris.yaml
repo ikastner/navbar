@@ -1,0 +1,566 @@
+↓favoritesSidebar [ngx.components.UIElement-1762535410842]: 
+  tagName: aside
+  ↓Attr [ngx.components.UIAttribute-1762535410845]: 
+    attrName: class
+    attrValue: 
+      - xmlizable: 
+        - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+        - MobileSmartSourceType: plain:favorites-sidebar
+  ↓headerWrapper [ngx.components.UIElement-1762535410848]: 
+    tagName: div
+    ↓Attr [ngx.components.UIAttribute-1762535410851]: 
+      attrName: class
+      attrValue: 
+        - xmlizable: 
+          - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+          - MobileSmartSourceType: plain:favorites-header-wrapper
+    ↓labelToggle [ngx.components.UIElement-1762535410854]: 
+      tagName: label
+      ↓Attr [ngx.components.UIAttribute-1762535410857]: 
+        attrName: for
+        attrValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:favorites-toggle
+      ↓Attr1 [ngx.components.UIAttribute-1762535410860]: 
+        attrName: class
+        attrValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:favorites-header
+      ↓iconToggle [ngx.components.UIElement-1762535410863]: 
+        selfClose: true
+        tagName: img
+        ↓Attr [ngx.components.UIAttribute-1762535410866]: 
+          attrName: src
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:assets/home/icon-chevron-left.svg
+        ↓Attr1 [ngx.components.UIAttribute-1762535410869]: 
+          attrName: alt
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:Toggle
+      ↓h2 [ngx.components.UIElement-1762535410872]: 
+        tagName: h2
+        ↓Attr [ngx.components.UIAttribute-1762535410875]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:favorites-title
+        ↓Text [ngx.components.UIText-1762535410878]: 
+          textValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:Favoris
+    ↓btnCheck [ngx.components.UIElement-1762535410881]: 
+      tagName: button
+      ↓Attr [ngx.components.UIAttribute-1762535410884]: 
+        attrName: class
+        attrValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:favorites-check
+      ↓Attr1 [ngx.components.UIAttribute-1762535410887]: 
+        attrName: aria-label
+        attrValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:Sélectionner tout
+      ↓iconCheck [ngx.components.UIElement-1762535410890]: 
+        selfClose: true
+        tagName: img
+        ↓Attr [ngx.components.UIAttribute-1762535410893]: 
+          attrName: src
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:assets/home/icon-check.svg
+        ↓Attr1 [ngx.components.UIAttribute-1762535410896]: 
+          attrName: alt
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:Check
+  ↓favoritesList [ngx.components.UIElement-1762535410899]: 
+    tagName: div
+    ↓Attr [ngx.components.UIAttribute-1762535410902]: 
+      attrName: class
+      attrValue: 
+        - xmlizable: 
+          - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+          - MobileSmartSourceType: plain:favorites-list
+    ↓item1 [ngx.components.UIElement-1762535410905]: 
+      tagName: div
+      ↓Attr [ngx.components.UIAttribute-1762535410908]: 
+        attrName: class
+        attrValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:favorite-item
+      ↓iconDiv [ngx.components.UIElement-1762535410911]: 
+        tagName: div
+        ↓Attr [ngx.components.UIAttribute-1762535410914]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:favorite-item__icon
+        ↓appIcon [ngx.components.UIElement-1762535410917]: 
+          tagName: div
+          ↓Attr [ngx.components.UIAttribute-1762535410920]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:app-icon app-icon--primary
+          ↓iconImg [ngx.components.UIElement-1762535410923]: 
+            selfClose: true
+            tagName: img
+            ↓Attr [ngx.components.UIAttribute-1762535410926]: 
+              attrName: src
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:assets/home/app-icon-oburo.svg
+            ↓Attr1 [ngx.components.UIAttribute-1762535410929]: 
+              attrName: alt
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:O'Buro
+      ↓infoDiv [ngx.components.UIElement-1762535410932]: 
+        tagName: div
+        ↓Attr [ngx.components.UIAttribute-1762535410935]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:favorite-item__info
+        ↓h3 [ngx.components.UIElement-1762535410938]: 
+          tagName: h3
+          ↓Attr [ngx.components.UIAttribute-1762535410941]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:favorite-item__name
+          ↓Text [ngx.components.UIText-1762535410944]: 
+            textValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:O'Buro
+        ↓span [ngx.components.UIElement-1762535410947]: 
+          tagName: span
+          ↓Attr [ngx.components.UIAttribute-1762535410950]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:favorite-item__version
+          ↓Text [ngx.components.UIText-1762535410953]: 
+            textValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:version 24.5.003
+      ↓btnMenu [ngx.components.UIElement-1762535410956]: 
+        tagName: button
+        ↓Attr [ngx.components.UIAttribute-1762535410959]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:favorite-item__menu
+        ↓Attr1 [ngx.components.UIAttribute-1762535410962]: 
+          attrName: aria-label
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:Options
+        ↓Text [ngx.components.UIText-1762535410965]: 
+          textValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:⋯
+    ↓item2 [ngx.components.UIElement-1762535410968]: 
+      tagName: div
+      ↓Attr [ngx.components.UIAttribute-1762535410971]: 
+        attrName: class
+        attrValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:favorite-item
+      ↓iconDiv [ngx.components.UIElement-1762535410974]: 
+        tagName: div
+        ↓Attr [ngx.components.UIAttribute-1762535410977]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:favorite-item__icon
+        ↓appIcon [ngx.components.UIElement-1762535410980]: 
+          tagName: div
+          ↓Attr [ngx.components.UIAttribute-1762535410983]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:app-icon app-icon--primary
+          ↓rect1 [ngx.components.UIElement-1762535410986]: 
+            tagName: div
+            ↓Attr [ngx.components.UIAttribute-1762535410989]: 
+              attrName: class
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:app-icon__rect1
+          ↓iconImg [ngx.components.UIElement-1762535410992]: 
+            selfClose: true
+            tagName: img
+            ↓Attr [ngx.components.UIAttribute-1762535410995]: 
+              attrName: src
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:assets/home/app-icon-heuresup-part.svg
+            ↓Attr1 [ngx.components.UIAttribute-1762535410998]: 
+              attrName: alt
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:HeureSup
+          ↓rect2 [ngx.components.UIElement-1762535411001]: 
+            tagName: div
+            ↓Attr [ngx.components.UIAttribute-1762535411004]: 
+              attrName: class
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:app-icon__rect2
+          ↓rect3 [ngx.components.UIElement-1762535411007]: 
+            tagName: div
+            ↓Attr [ngx.components.UIAttribute-1762535411010]: 
+              attrName: class
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:app-icon__rect3
+      ↓infoDiv [ngx.components.UIElement-1762535411013]: 
+        tagName: div
+        ↓Attr [ngx.components.UIAttribute-1762535411016]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:favorite-item__info
+        ↓h3 [ngx.components.UIElement-1762535411019]: 
+          tagName: h3
+          ↓Attr [ngx.components.UIAttribute-1762535411022]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:favorite-item__name
+          ↓Text [ngx.components.UIText-1762535411025]: 
+            textValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:HeureSup
+        ↓span [ngx.components.UIElement-1762535411028]: 
+          tagName: span
+          ↓Attr [ngx.components.UIAttribute-1762535411031]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:favorite-item__version
+          ↓Text [ngx.components.UIText-1762535411034]: 
+            textValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:version 24.5.003
+      ↓btnMenu [ngx.components.UIElement-1762535411037]: 
+        tagName: button
+        ↓Attr [ngx.components.UIAttribute-1762535411040]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:favorite-item__menu
+        ↓Attr1 [ngx.components.UIAttribute-1762535411043]: 
+          attrName: aria-label
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:Options
+        ↓Text [ngx.components.UIText-1762535411046]: 
+          textValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:⋯
+    ↓item3 [ngx.components.UIElement-1762535411049]: 
+      tagName: div
+      ↓Attr [ngx.components.UIAttribute-1762535411052]: 
+        attrName: class
+        attrValue: 
+          - xmlizable: 
+            - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+            - MobileSmartSourceType: plain:favorite-item
+      ↓iconDiv [ngx.components.UIElement-1762535411055]: 
+        tagName: div
+        ↓Attr [ngx.components.UIAttribute-1762535411058]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:favorite-item__icon
+        ↓appIcon [ngx.components.UIElement-1762535411061]: 
+          tagName: div
+          ↓Attr [ngx.components.UIAttribute-1762535411064]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:app-icon app-icon--primary
+          ↓iconImg [ngx.components.UIElement-1762535411067]: 
+            selfClose: true
+            tagName: img
+            ↓Attr [ngx.components.UIAttribute-1762535411070]: 
+              attrName: src
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:assets/home/app-icon-secursafe.svg
+            ↓Attr1 [ngx.components.UIAttribute-1762535411073]: 
+              attrName: alt
+              attrValue: 
+                - xmlizable: 
+                  - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                  - MobileSmartSourceType: plain:SecurSafe
+      ↓infoDiv [ngx.components.UIElement-1762535411076]: 
+        tagName: div
+        ↓Attr [ngx.components.UIAttribute-1762535411079]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:favorite-item__info
+        ↓h3 [ngx.components.UIElement-1762535411082]: 
+          tagName: h3
+          ↓Attr [ngx.components.UIAttribute-1762535411085]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:favorite-item__name
+          ↓Text [ngx.components.UIText-1762535411088]: 
+            textValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:SecurSafe
+        ↓span [ngx.components.UIElement-1762535411091]: 
+          tagName: span
+          ↓Attr [ngx.components.UIAttribute-1762535411094]: 
+            attrName: class
+            attrValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:favorite-item__version
+          ↓Text [ngx.components.UIText-1762535411097]: 
+            textValue: 
+              - xmlizable: 
+                - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+                - MobileSmartSourceType: plain:version 24.5.003
+      ↓btnMenu [ngx.components.UIElement-1762535411100]: 
+        tagName: button
+        ↓Attr [ngx.components.UIAttribute-1762535411103]: 
+          attrName: class
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:favorite-item__menu
+        ↓Attr1 [ngx.components.UIAttribute-1762535411106]: 
+          attrName: aria-label
+          attrValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:Options
+        ↓Text [ngx.components.UIText-1762535411109]: 
+          textValue: 
+            - xmlizable: 
+              - ↑classname: com.twinsoft.convertigo.beans.ngx.components.MobileSmartSourceType
+              - MobileSmartSourceType: plain:⋯
+↓Style [ngx.components.UIStyle-1762535411112]: 
+  styleContent: 
+    - xmlizable: 
+      - ↑classname: com.twinsoft.convertigo.beans.common.FormatedContent
+      - com.twinsoft.convertigo.beans.common.FormatedContent: 
+        →: |
+          '.favorites-sidebar {
+            background: #ffffff;
+            border-style: solid;
+            border-color: #e6e9ec;
+            border-width: 0px 0px 0px 1px;
+            padding: 24px 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+            align-items: flex-start;
+            justify-content: flex-start;
+            flex-shrink: 0;
+            position: fixed;
+            right: 0;
+            top: 0;
+            height: 100vh;
+            width: 240px;
+            min-width: 240px;
+            transition: width 0.3s ease, min-width 0.3s ease, padding 0.3s ease, opacity 0.3s ease, visibility 0.3s ease;
+            overflow-y: auto;
+            overflow-x: hidden;
+            z-index: 500;
+            opacity: 1;
+            visibility: visible;
+          }
+          
+          .favorites-header-wrapper {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: space-between;
+            align-self: stretch;
+            gap: 12px;
+          }
+          
+          .favorites-header {
+            padding: 8px;
+            display: flex;
+            flex-direction: row;
+            gap: 12px;
+            align-items: center;
+            justify-content: flex-start;
+            flex: 1;
+            flex-shrink: 0;
+            position: relative;
+            cursor: pointer;
+            transition: background 0.2s ease;
+            border-radius: 8px;
+            margin: -8px 0 -8px -8px;
+          }
+          
+          .favorites-header:hover {
+            background: #f8f9fa;
+          }
+          
+          .favorites-header > img:first-child {
+            width: 20px;
+            height: 20px;
+            flex-shrink: 0;
+            position: relative;
+            transition: transform 0.3s ease;
+          }
+          
+          .favorites-title {
+            color: #1a428a;
+            font-family: "Montserrat", sans-serif;
+            font-size: 18px;
+            font-weight: 700;
+            font-style: normal;
+            flex: 1;
+          }
+          
+          .favorites-check {
+            background: #0071ce;
+            border-radius: 50%;
+            width: 28px;
+            height: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 6px;
+            flex-shrink: 0;
+          }
+          
+          .favorites-check img {
+            width: 16px;
+            height: 16px;
+          }
+          
+          .favorites-list {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            align-items: flex-start;
+            justify-content: flex-start;
+            flex-shrink: 0;
+            align-self: stretch;
+            position: relative;
+            overflow-y: auto;
+            flex: 1;
+          }
+          
+          .favorite-item {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: flex-start;
+            gap: 12px;
+            align-self: stretch;
+            flex-shrink: 0;
+            position: relative;
+            padding: 8px 0;
+            border-bottom: 1px solid #f8f9fa;
+          }
+          
+          .favorite-item:last-child {
+            border-bottom: none;
+          }
+          
+          .favorite-item__icon {
+            flex-shrink: 0;
+          }
+          
+          .favorite-item__info {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+            flex: 1;
+          }
+          
+          .favorite-item__name {
+            color: #212529;
+            font-family: "Roboto-Bold", sans-serif;
+            font-size: 14px;
+            font-weight: 700;
+            margin: 0;
+          }
+          
+          .favorite-item__version {
+            color: #6c757d;
+            font-family: "Roboto-Regular", sans-serif;
+            font-size: 12px;
+            font-weight: 400;
+          }
+          
+          .favorite-item__menu {
+            background: transparent;
+            border: none;
+            padding: 4px 8px;
+            cursor: pointer;
+            flex-shrink: 0;
+          }
+          
+          .favorite-item__menu span {
+            color: #6c757d;
+            font-size: 20px;
+            font-weight: bold;
+            line-height: 1;
+          }
+          
+          .favorite-item__menu:hover {
+            background: #f8f9fa;
+            border-radius: 4px;
+          }
+          '
